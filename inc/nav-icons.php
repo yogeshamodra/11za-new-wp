@@ -1,0 +1,32 @@
+<?php
+/** Icons for the header dropdown items. Use the key as a CSS class on a menu item: icon-<key>. */
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+function za_nav_icons() {
+	return array(
+		'shared-team-inbox' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path> </svg>',
+		'broadcast-campaigns' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"></path> <path d="M16 9a4 4 0 0 1 0 6"></path> <path d="M19 6a8 8 0 0 1 0 12"></path> </svg>',
+		'chatbot-flow-builder' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="4" y="8" width="16" height="12" rx="3"></rect> <path d="M12 4v4M9 13h.01M15 13h.01M9 17h6"></path> </svg>',
+		'ai-calls-new' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2z"> </path> </svg>',
+		'shopify-woocommerce' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M5 7h14l-1 13H6z"></path> <path d="M9 7a3 3 0 0 1 6 0"></path> </svg>',
+		'analytics-reports' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path> </svg>',
+		'integrations-api' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="6" cy="18" r="2.5"></circle> <circle cx="18" cy="6" r="2.5"></circle> <path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"></path> </svg>',
+		'api-setup-blue-tick' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="4" y="11" width="16" height="10" rx="2"></rect> <path d="M8 11V7a4 4 0 0 1 8 0v4"></path> </svg>',
+		'mobile-app' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="7" y="2" width="10" height="20" rx="2"></rect> <path d="M11 18h2"></path> </svg>',
+		'real-estate' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path> </svg>',
+		'd2c-e-commerce' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="9" cy="20" r="1.5"></circle> <circle cx="17" cy="20" r="1.5"></circle> <path d="M3 4h2l2.4 11h10.2L20 8H6.2"></path> </svg>',
+		'education-coaching' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M2 9l10-5 10 5-10 5z"></path> <path d="M6 11v5c3 2 9 2 12 0v-5"></path> </svg>',
+		'clinics-hospitals' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"></path> </svg>',
+		'manufacturing-b2b' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M3 21V10l6 4V10l6 4V6l6 3v12z"></path> </svg>',
+		'travel-tours' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M2 16l20-8-6 12-3-5z"></path> <path d="M13 15l-4 3"></path> </svg>',
+		'restaurants-caf-s' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M17 3c-2 2-3 5-3 8h3v10"></path> </svg>',
+		'jewellery-retail' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M6 3h12l4 6-10 12L2 9z"></path> <path d="M2 9h20M12 21L8 9l4-6 4 6z"></path> </svg>',
+		'knowledge-center' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 19V5M9 7h6M9 11h6"></path></svg>',
+		'api-docs' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"></path></svg>',
+		'blog' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"></path><path d="M8 9h8M8 13h8M8 17h5"></path></svg>',
+		'about-us' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path></svg>',
+		'contact' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>',
+	);
+}
