@@ -14,7 +14,7 @@ get_header();
           <img src="<?php echo za_asset('images/meta.png'); ?>" alt="" width="24" height="24" /></span>
         <h1>
           1 WhatsApp number that
-          <span class="rot" aria-live="polite"><span id="rotText">puts your whole team on one inbox.</span><span
+          <span class="rot" aria-live="off"><span id="rotText">puts your whole team on one inbox.</span><span
               class="caret" aria-hidden="true"></span></span>
         </h1>
         <p class="lede">
@@ -1261,13 +1261,7 @@ get_header();
               <svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#09AF72" stroke-width="2.6"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>Rich media &amp; files manager
-            </li>
-            <li>
-              <svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#09AF72" stroke-width="2.6"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>Interactive button messages
+              </svg>Rich media &amp; interactive buttons
             </li>
           </ul>
         </div>

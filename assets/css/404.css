@@ -1,0 +1,10 @@
+/* 404 page. Builds on homepage.css tokens. */
+.nf-hero { text-align: center; padding-block: clamp(56px, 9vw, 120px); background: radial-gradient(ellipse at 50% 0%, #fff 0%, transparent 60%), radial-gradient(ellipse at 0% 60%, rgba(37, 211, 102, .12), transparent 50%), #F1FBF6; border-bottom: 1px solid #D4EADF; }
+.nf-code { display: inline-flex; align-items: center; justify-content: center; gap: .04em; font-size: clamp(5rem, 16vw, 10rem); font-weight: 800; line-height: 1; letter-spacing: -.05em; color: var(--navy); margin-bottom: 18px; }
+.nf-bubble { display: inline-grid; place-items: center; width: .85em; height: .85em; border-radius: 50%; background: var(--green); color: #fff; box-shadow: 0 18px 40px -16px rgba(9, 175, 114, .6); }
+.nf-bubble svg { width: 52%; height: 52%; }
+.nf-hero h1 { font-size: clamp(2rem, 4.6vw, 3.2rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.08; margin: 14px 0 0; }
+.nf-hero .lede { margin: 16px auto 0; max-width: 52ch; }
+.nf-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 28px; }
+.nf-help { margin-top: 22px; color: var(--muted); }
+.nf-help a { color: var(--deep); font-weight: 700; }

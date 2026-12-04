@@ -84,6 +84,12 @@ function za_page_key() {
 	if ( is_page_template( 'template-legal.php' ) ) {
 		return 'legal';
 	}
+	if ( is_page_template( 'template-qr-code.php' ) ) {
+		return 'qr';
+	}
+	if ( is_page_template( 'template-link-generator.php' ) ) {
+		return 'link';
+	}
 	return '';
 }
 
@@ -105,6 +111,14 @@ function za_page_meta() {
 		'contact' => array(
 			'title' => 'Contact us | 11za WhatsApp Business API',
 			'desc'  => 'Talk to the 11za team. Message us on WhatsApp, email hello@11za.com or send us a note. We reply within one working day.',
+		),
+		'link'  => array(
+			'title' => 'Free WhatsApp Link Generator (wa.me Click-to-Chat) | 11za',
+			'desc'  => 'Create a free WhatsApp click-to-chat link with a pre-filled message. Works with the WhatsApp Business app and API. Copy the wa.me link or button code in seconds.',
+		),
+		'qr'      => array(
+			'title' => 'Free WhatsApp QR Code Generator (Download PNG & SVG) | 11za',
+			'desc'  => 'Generate a free WhatsApp QR code that opens a chat with your number and a pre-filled message. Download as PNG or SVG for shop counters, packaging and print.',
 		),
 		'pricing' => array(
 			'title' => 'Pricing | 11za WhatsApp Business API',
@@ -169,6 +183,10 @@ add_action(
 		wp_enqueue_style( 'za-bootstrap', 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css', array(), null );
 		wp_enqueue_style( 'za-home', $uri . '/assets/css/homepage.css', array( 'za-bootstrap', 'za-font' ), $ver( 'assets/css/homepage.css' ) );
 
+		if ( is_404() ) {
+			wp_enqueue_style( 'za-404', $uri . '/assets/css/404.css', array( 'za-home' ), $ver( 'assets/css/404.css' ) );
+		}
+
 		if ( 'about' === $key ) {
 			wp_enqueue_style( 'za-about', $uri . '/assets/css/about.css', array( 'za-home' ), $ver( 'assets/css/about.css' ) );
 			wp_enqueue_script( 'za-about', $uri . '/assets/js/about.js', array(), $ver( 'assets/js/about.js' ), true );
@@ -209,6 +227,13 @@ add_action(
 		if ( 'pricing' === $key ) {
 			wp_enqueue_style( 'za-pricing', $uri . '/assets/css/pricing.css', array( 'za-home' ), $ver( 'assets/css/pricing.css' ) );
 			wp_enqueue_script( 'za-pricing', $uri . '/assets/js/pricing.js', array(), $ver( 'assets/js/pricing.js' ), true );
+		}
+
+		if ( 'qr' === $key || 'link' === $key ) {
+			wp_enqueue_style( 'za-tools', $uri . '/assets/css/tools.css', array( 'za-home' ), $ver( 'assets/css/tools.css' ) );
+			wp_enqueue_script( 'za-product', $uri . '/assets/js/product.js', array(), $ver( 'assets/js/product.js' ), true );
+			wp_enqueue_script( 'za-qrcode', 'https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js', array(), null, true );
+			wp_enqueue_script( 'za-tools', $uri . '/assets/js/tools.js', array( 'za-qrcode' ), $ver( 'assets/js/tools.js' ), true );
 		}
 
 		if ( 'legal' === $key ) {
