@@ -29,6 +29,7 @@
     </div>
   </div>
 <?php endif; ?>
+<?php if ( ! za_signup_bare() ) : ?>
 <header class="top" id="top">
     <div class="container wrap nav">
       <a class="brand" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="11za home"><span class="logo"><img class="logo-img full" src="<?php echo za_asset( 'images/11ZA_logo.png' ); ?>" alt="11za" width="1508" height="692"></span></a>
@@ -74,3 +75,4 @@
       </details>
     </div>
   </header>
+<?php endif; ?>

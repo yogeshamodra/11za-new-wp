@@ -2,16 +2,26 @@
 /** Signup form body: signup-rk-infotech (new design, same layout as the other partner pages). */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 ?>
+/*
+ * RK Infotech Signup Form — (Meta Cloud API direct) version
+ *
+ * CHANGES vs old Tyntec version:
+ *  1. solutionID: 851651536751222 -> 2301794216985187
+ *  2. postMessage listener added -> waba_id + phone_number_id capture (sessionInfoVersion 3)
+ *  3. sessionInfo (waba_id, phone_number_id, business_id) ab dataToSend me jata hai
+ *  4. ES_CONFIG ek jagah define — future me solution/config change = 1 line
+ *  5. BUG FIX: 11zaMetaform fetch response .json() se parse nahi ho raha tha,
+ *     isliye res.Status hamesha undefined aata tha aur success message kabhi
+ *     dikhta hi nahi tha. Ab .then(res => res.json()) add kiya hai.
+ *  6. Endpoint: /11zaMetaform -> /11zaMetaform/cloud11zasignup
+ *  7. appId add kiya dataToSend me
+ *  8. Fallback message add kiya (backend fail ho to bhi user ko response dikhega)
+ *  9. NEW: Plan Type dropdown add kiya (pehle 'monthly' hardcoded tha)
+ *  Partner-specific fields (hiddenvalue, partnerName, type) same rakhe hain.
+ */
+?>
 <main>
-
-<section class="pr-hero pr-hub-hero">
-  <div class="container wrap">
-    <nav class="pr-crumbs" aria-label="Breadcrumb" style="justify-content:center"><a href="<?php echo esc_url( home_url( '/' ) ); ?>">Home</a><span aria-hidden="true">/</span>Sign up</nav>
-    <span class="eyebrow">Get started · RK Infotech</span>
-    <h1>Create your <span class="hl">WhatsApp Business API</span> account</h1>
-    <p class="lede">Fill in your business details, then continue with Facebook to connect your WhatsApp Business Account.</p>
-  </div>
-</section>
+  
 
 <section class="pr-sec ct-main">
   <div class="container wrap">
@@ -75,10 +85,10 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
             <textarea name="address" id="address" rows="3" autocomplete="street-address" placeholder="Address"></textarea>
             <span class="text-danger d-none" id="aerror"></span>
           </label>
-          <label class="su-check"><input type="checkbox" name="terms" id="terms" value=""> <span>I agree to our <a href="<?php echo esc_url( home_url( '/terms-conditions/' ) ); ?>" target="_blank" rel="noopener">Terms and Conditions</a></span></label>
+          <label class="su-check"><input type="checkbox" name="terms" id="terms" value=""> <span>I agree to our <a href="#" target="_blank" rel="noopener">Terms and Conditions</a></span></label>
           <span class="text-danger d-none" id="terror"></span>
           <button class="btn btn-green su-fb fbLoginBtn" onclick="openWhatsAppSignupModal(event);"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.3h-3.2V8.4c0-.9.3-1.6 1.7-1.6h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.4v3.3h2.8V22z"/></svg> Signup with Facebook</button>
-          <p class="ct-note">A Facebook window opens so you can connect your WhatsApp Business Account. See our <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy Policy</a>.</p>
+          <!-- <p class="ct-note">A Facebook window opens so you can connect your WhatsApp Business Account. See our <a href="<?php echo esc_url( home_url( '/privacy-policy/' ) ); ?>">Privacy Policy</a>.</p> -->
         </form>
       </div>
 

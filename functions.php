@@ -38,6 +38,15 @@ function za_signup_templates() {
 }
 
 /**
+ * True on signup pages that should show no site header/footer.
+ * Every "Signup - ..." template except AdKrity (the generic "Signup Form" keeps them too).
+ */
+function za_signup_bare() {
+	$tpls = array_diff( array_keys( za_signup_templates() ), array( 'template-signup-adkrity.php' ) );
+	return is_page_template( $tpls );
+}
+
+/**
  * Which signup form to show on this page.
  * A form-specific template decides it (the slug is free to change). The generic
  * "Signup Form" template still falls back to the page slug, then to the plain form.
