@@ -33,6 +33,7 @@ function za_signup_templates() {
 		'template-signup-respondly.php'        => 'signup-respondly',
 		'template-signup-rk-infotech.php'      => 'signup-rk-infotech',
 		'template-signup-sunrise-software.php' => 'signup-sunrise-software',
+		'template-signup-stunningworks.php'    => 'signup-stunningworks',
 		'template-signup-vastra.php'           => 'vastra-signup',
 	);
 }
@@ -852,6 +853,7 @@ function signup_form_listing_page() {
                 <option value="bulkyMarketing" <?php selected($_GET['filter_type'] ?? '', 'bulkyMarketing'); ?>>Bulky Marketing</option>
                 <option value="hisabKitab" <?php selected($_GET['filter_type'] ?? '', 'hisabKitab'); ?>>Hisab Kitab</option>
                 <option value="jiyaninfosoft" <?php selected($_GET['filter_type'] ?? '', 'jiyaninfosoft'); ?>>Jiyan Infosoft</option>
+                <option value="stunningworks" <?php selected($_GET['filter_type'] ?? '', 'stunningworks'); ?>>Stunning Works</option>
             </select>
             <input type="text" name="s" value="<?php echo esc_attr($_GET['s'] ?? ''); ?>" placeholder="Search Data" />
             <input type="submit" class="button button-primary" value="Filter">
