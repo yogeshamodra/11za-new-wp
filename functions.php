@@ -99,7 +99,45 @@ function za_page_key() {
 	if ( is_page_template( 'template-link-generator.php' ) ) {
 		return 'link';
 	}
+	if ( is_page_template( za_product_templates() ) ) {
+		return 'product';
+	}
+	if ( is_page_template( za_solution_templates() ) ) {
+		return 'solution';
+	}
 	return '';
+}
+
+/** Page templates in products/ (the product pages). */
+function za_product_templates() {
+	return array_map( function ( $f ) { return 'products/' . $f; }, array_keys( za_page_seo( 'products' ) ) );
+}
+
+/** Page templates in solutions/ (the industry pages). */
+function za_solution_templates() {
+	return array_map( function ( $f ) { return 'solutions/' . $f; }, array_keys( za_page_seo( 'solutions' ) ) );
+}
+
+/**
+ * Title, meta description and FAQ JSON-LD for the product/solution templates (inc/page-seo.json,
+ * keyed by template file name). With $folder, only that folder's templates are returned;
+ * without it, the entry for the current page.
+ */
+function za_page_seo( $folder = '' ) {
+	static $all = null;
+	if ( null === $all ) {
+		$file = get_template_directory() . '/inc/page-seo.json';
+		$all  = file_exists( $file ) ? json_decode( file_get_contents( $file ), true ) : array();
+		$all  = is_array( $all ) ? $all : array();
+	}
+	if ( ! $folder ) {
+		$tpl = get_page_template_slug( get_queried_object_id() );
+		$tpl = $tpl ? basename( $tpl ) : '';
+		return isset( $all[ $tpl ] ) ? $all[ $tpl ] : array();
+	}
+	return array_filter( $all, function ( $k ) use ( $folder ) {
+		return file_exists( get_template_directory() . '/' . $folder . '/' . $k );
+	}, ARRAY_FILTER_USE_KEY );
 }
 
 /** Browser titles and meta descriptions, same as the static pages. */
@@ -153,6 +191,10 @@ add_filter(
 		if ( 'signup' === $key || 'apidoc' === $key ) {
 			return get_the_title( get_queried_object_id() ) . ' | 11za WhatsApp Business API';
 		}
+		if ( 'product' === $key || 'solution' === $key ) {
+			$seo = za_page_seo();
+			return ! empty( $seo['title'] ) ? html_entity_decode( $seo['title'] ) : $title;
+		}
 		return isset( $meta[ $key ] ) ? $meta[ $key ]['title'] : $title;
 	}
 );
@@ -162,6 +204,15 @@ add_action(
 	function () {
 		$key  = za_page_key();
 		$meta = za_page_meta();
+		if ( in_array( $key, array( 'product', 'solution', 'integrations' ), true ) ) {
+			$seo = za_page_seo();
+			if ( ! empty( $seo['desc'] ) ) {
+				echo '<meta name="description" content="' . esc_attr( html_entity_decode( $seo['desc'] ) ) . '">' . "\n";
+			}
+			foreach ( (array) ( isset( $seo['ld'] ) ? $seo['ld'] : array() ) as $ld ) {
+				echo '<script type="application/ld+json">' . $ld . '</script>' . "\n";
+			}
+		}
 		if ( isset( $meta[ $key ] ) ) {
 			echo '<meta name="description" content="' . esc_attr( $meta[ $key ]['desc'] ) . '">' . "\n";
 		}
@@ -215,6 +266,28 @@ add_action(
 		if ( 'integrations' === $key ) {
 			wp_enqueue_style( 'za-product', $uri . '/assets/css/product.css', array( 'za-home' ), $ver( 'assets/css/product.css' ) );
 			wp_enqueue_script( 'za-product', $uri . '/assets/js/product.js', array(), $ver( 'assets/js/product.js' ), true );
+		}
+
+		if ( 'product' === $key || 'solution' === $key ) {
+			wp_enqueue_style( 'za-product', $uri . '/assets/css/product.css', array( 'za-home' ), $ver( 'assets/css/product.css' ) );
+			wp_enqueue_script( 'za-product', $uri . '/assets/js/product.js', array(), $ver( 'assets/js/product.js' ), true );
+		}
+
+		if ( 'product' === $key ) {
+			wp_enqueue_style( 'za-all-products', $uri . '/assets/css/all-products.css', array( 'za-product' ), $ver( 'assets/css/all-products.css' ) );
+			if ( is_page_template( 'products/template-ai-calls.php' ) ) {
+				wp_enqueue_script( 'za-ai-calls', $uri . '/assets/js/ai-calls.js', array(), $ver( 'assets/js/ai-calls.js' ), true );
+			}
+		}
+
+		if ( 'solution' === $key ) {
+			// same order as the static pages
+			$prev = 'za-product';
+			foreach ( array( 'solutions', 'solution-modern', 'solutions-day', 'solutions-templates' ) as $css ) {
+				wp_enqueue_style( 'za-' . $css, $uri . '/assets/css/' . $css . '.css', array( $prev ), $ver( 'assets/css/' . $css . '.css' ) );
+				$prev = 'za-' . $css;
+			}
+			wp_enqueue_script( 'za-solution-modern', $uri . '/assets/js/solution-modern.js', array(), $ver( 'assets/js/solution-modern.js' ), true );
 		}
 
 		if ( 'docs' === $key ) {

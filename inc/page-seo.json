@@ -1,0 +1,113 @@
+{
+ "template-ai-calls.php": {
+  "title": "AI Calls | 11za WhatsApp Business API",
+  "desc": "11za's AI voice agent calls new leads within seconds, asks your qualifying questions, books the visit or demo and drops a summary into your shared inbox.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What does the AI voice agent do on a call?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It calls a new lead within seconds, asks the qualifying questions you set, and books a visit or demo when the lead is ready. Your team does not have to dial first.\"}},{\"@type\":\"Question\",\"name\":\"What do we get once the call ends?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A summary of the call is added to your shared inbox. If a visit or demo was booked, the lead also gets a WhatsApp confirmation, and your team continues from the summary.\"}},{\"@type\":\"Question\",\"name\":\"Is AI Calls available to everyone yet?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not yet. AI Calls is new and in early access. Book a demo and our team will confirm availability and details for your business.\"}}]}"
+  ]
+ },
+ "template-analytics.php": {
+  "title": "Analytics & reports | 11za WhatsApp Business API",
+  "ld": []
+ },
+ "template-broadcasts.php": {
+  "title": "Broadcast campaigns | 11za WhatsApp Business API",
+  "ld": [
+   "\n      {\n        \"@context\": \"https://schema.org\",\n        \"@type\": \"FAQPage\",\n        \"mainEntity\": [\n          {\n            \"@type\": \"Question\",\n            \"name\": \"Why do broadcasts need approved templates?\",\n            \"acceptedAnswer\": {\n              \"@type\": \"Answer\",\n              \"text\": \"WhatsApp requires a Meta-approved template for any message your business starts. Once a template is approved, you can send it to your customer list.\"\n            }\n          },\n          {\n            \"@type\": \"Question\",\n            \"name\": \"How many messages can I send per second?\",\n            \"acceptedAnswer\": {\n              \"@type\": \"Answer\",\n              \"text\": \"Up to 80 messages a second. Your account starts at 250 and the limit rises gradually depending on your account's health.\"\n            }\n          },\n          {\n            \"@type\": \"Question\",\n            \"name\": \"Who pays for WhatsApp message charges?\",\n            \"acceptedAnswer\": {\n              \"@type\": \"Answer\",\n              \"text\": \"Meta bills WhatsApp conversation charges separately from your 11za plan, at Meta's rates. The pricing page lists our plans and gives an estimate of campaign cost.\"\n            }\n          },\n          {\n            \"@type\": \"Question\",\n            \"name\": \"Will my number get blocked if I send bulk broadcasts?\",\n            \"acceptedAnswer\": {\n              \"@type\": \"Answer\",\n              \"text\": \"Not by itself. Meta lowers your messaging limit if many people block or report you, so message only opted-in customers. 11za shows your account health.\"\n            }\n          },\n          {\n            \"@type\": \"Question\",\n            \"name\": \"Can I send WhatsApp broadcasts to customers who haven't saved my number?\",\n            \"acceptedAnswer\": {\n              \"@type\": \"Answer\",\n              \"text\": \"Yes. With the WhatsApp Business API, you can message any opted-in customer, even if they haven't saved your number.\"\n            }\n          }\n        ]\n      }\n    "
+  ]
+ },
+ "template-chatbot.php": {
+  "title": "Chatbot & flow builder | 11za WhatsApp Business API",
+  "desc": "Build no-code WhatsApp chatbots and auto-replies that answer customers around the clock. Interactive buttons, flows and hand-over to your team.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I build a chatbot without any coding?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The flow builder is no-code, so your team can create and edit flows visually.\"}},{\"@type\":\"Question\",\"name\":\"What happens when a customer needs a real person?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The chat moves to the shared inbox. Your team member sees the full history and can reply right away.\"}},{\"@type\":\"Question\",\"name\":\"Will the chatbot reply outside working hours?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. It answers instantly at any hour, handles common questions and collects details, then passes the chat to your team when a person is needed.\"}}]}"
+  ]
+ },
+ "template-mobile-app.php": {
+  "title": "Mobile app | 11za WhatsApp Business API",
+  "desc": "Manage your WhatsApp chats on the go with the 11za app for Android and iPhone.",
+  "ld": []
+ },
+ "template-shopify.php": {
+  "title": "Shopify & WooCommerce automations | 11za WhatsApp Business API",
+  "desc": "Order confirmation, COD confirmation, COD to prepaid, cart recovery, delivery updates and review requests on WhatsApp for Shopify and WooCommerce stores.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Does this work for both Shopify and WooCommerce?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. 11za supports store automations for both Shopify and WooCommerce.\"}},{\"@type\":\"Question\",\"name\":\"How does COD confirmation work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"When a COD order is placed, the customer gets a WhatsApp message with Confirm Order and Cancel Order buttons. You can check their intent before you ship.\"}},{\"@type\":\"Question\",\"name\":\"Do order updates and review requests go out automatically?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Customers get an order confirmation with a View Order button, and a later review request with a rating button, without your team sending anything by hand.\"}}]}"
+  ]
+ },
+ "template-team-inbox.php": {
+  "title": "Shared team inbox | 11za WhatsApp Business API",
+  "desc": "1 WhatsApp number for your whole team. A shared inbox with roles, notes, tags and auto-assignment, on the official WhatsApp Business API.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can the whole team use one WhatsApp number?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Multiple team members can share one number through the 11za shared inbox.\"}},{\"@type\":\"Question\",\"name\":\"How do I make sure every chat has an owner?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Assign conversations to team members, or let them auto-assign to the right person. Each chat then has a clear owner.\"}},{\"@type\":\"Question\",\"name\":\"Can my team reply from their phones?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The 11za app on Android and iPhone gives them the same shared inbox on the go.\"}}]}"
+  ]
+ },
+ "template-whatsapp-api-setup.php": {
+  "title": "WhatsApp API setup & blue tick | 11za WhatsApp Business API",
+  "desc": "Live on the official WhatsApp Business API in about 3 days. 11za handles Meta approval, team setup, training and help with your blue-tick application.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How is the WhatsApp Business API different from the WhatsApp Business app?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It is Meta's official WhatsApp for businesses. Many team members can use one number, you can send broadcasts at scale, run chatbots and connect other software.\"}},{\"@type\":\"Question\",\"name\":\"Can I keep my current business number?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"In most cases, yes. The number moves to the API, so it can no longer be used in the regular WhatsApp app. Our team walks you through the switch.\"}},{\"@type\":\"Question\",\"name\":\"Can you help me get the blue tick?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. We help you apply for the blue tick, the verified badge that shows customers your business is official. Meta makes the final decision, and terms and conditions apply.\"}}]}"
+  ]
+ },
+ "template-d2c-ecommerce.php": {
+  "title": "WhatsApp for D2C and e-commerce | 11za WhatsApp Business API",
+  "desc": "Recover carts, confirm COD orders and send order updates on WhatsApp, straight from your Shopify or WooCommerce store.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can WhatsApp confirm COD orders automatically?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. A confirmation message goes to the customer after they order, and unconfirmed COD orders are flagged for your team. See the Shopify & WooCommerce page for how orders connect.\"}},{\"@type\":\"Question\",\"name\":\"Can I recover abandoned carts on WhatsApp?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. With a store integration, cart-recovery messages can be sent to customers who left without buying, using Meta-approved templates.\"}},{\"@type\":\"Question\",\"name\":\"Can customers track their order on WhatsApp?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Order, shipping and delivery updates can be sent as template messages. Our team will confirm the setup for your store and courier.\"}},{\"@type\":\"Question\",\"name\":\"Can I send offers without annoying customers?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Broadcasts go only to opted-in contacts, and you can segment by past orders or interest so offers stay relevant.\"}},{\"@type\":\"Question\",\"name\":\"Who pays for the WhatsApp messages?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Meta charges for messages separately, at cost. The 11za plan covers the platform itself.\"}}]}"
+  ]
+ },
+ "template-education.php": {
+  "title": "WhatsApp for education and coaching | 11za WhatsApp Business API",
+  "desc": "Answer fee, batch and admission questions automatically, remind students about classes, and keep parents informed on the app they already use.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I send fee reminders and class notices to parents?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Broadcasts reach every opted-in contact, and you can segment by class or batch. Fee-due notices and class reminders use approved templates.\"}},{\"@type\":\"Question\",\"name\":\"Can the chatbot answer admission questions?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The bot can share fee structure, course details and demo-class timings, and pass serious enquiries to a counsellor.\"}},{\"@type\":\"Question\",\"name\":\"Can the bot hand over to a counsellor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Chats move to the shared inbox with the full history, so the counsellor does not ask again.\"}},{\"@type\":\"Question\",\"name\":\"Can I share brochures, timetables and recorded lessons?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Share PDFs, images and videos in chat and broadcasts.\"}},{\"@type\":\"Question\",\"name\":\"Can several counsellors use one institute number?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Many team members reply from one number, with enquiries assigned to a person so none are missed.\"}}]}"
+  ]
+ },
+ "template-healthcare.php": {
+  "title": "WhatsApp for clinics and hospitals | 11za WhatsApp Business API",
+  "desc": "Let patients ask about timings and book appointments on WhatsApp, send reminders to cut no-shows, and share reports and follow-ups.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can patients book appointments without calling?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The appointment bot takes booking requests in chat and passes them to your team.\"}},{\"@type\":\"Question\",\"name\":\"Can I send appointment and follow-up reminders?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Reminders and check-up follow-ups go out as approved template messages to patients who have opted in.\"}},{\"@type\":\"Question\",\"name\":\"Is patient information kept private?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Messages run on the official WhatsApp Business API. Ask our team how to set up consent and access for your clinic.\"}},{\"@type\":\"Question\",\"name\":\"Can reception and doctors share one number?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Your team replies from a shared inbox, and chats can be assigned to the right person.\"}},{\"@type\":\"Question\",\"name\":\"Can patients send reports or prescriptions on chat?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Patients can share photos and PDFs in chat, and your team sees them in the inbox.\"}}]}"
+  ]
+ },
+ "template-jewellery-retail.php": {
+  "title": "WhatsApp for jewellery and retail | 11za WhatsApp Business API",
+  "desc": "Broadcast new designs and festive offers, reply to price and availability questions quickly, and remind customers about special occasions.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I send photos of designs?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Share images, videos and catalogues in chat and broadcasts.\"}},{\"@type\":\"Question\",\"name\":\"Can I tell customers about new collections and festive offers?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Broadcasts reach opted-in contacts with approved templates, and you can segment by interest, such as bridal or daily wear.\"}},{\"@type\":\"Question\",\"name\":\"Can staff answer price and availability from one inbox?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Several team members reply from one number, so showroom and sales staff do not use personal phones.\"}},{\"@type\":\"Question\",\"name\":\"Can I remind customers of birthdays, anniversaries or savings-scheme dues?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Reminder messages can be sent as templates to opted-in customers. Our team will help set up the lists.\"}},{\"@type\":\"Question\",\"name\":\"Can I limit messages to interested customers?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Broadcasts go to opted-in contacts, and you can segment them by interest.\"}}]}"
+  ]
+ },
+ "template-manufacturing-b2b.php": {
+  "title": "WhatsApp for manufacturing and B2B | 11za WhatsApp Business API",
+  "desc": "Send your catalogue and price list the moment an enquiry arrives from IndiaMART, your website or a call, and keep dealers and buyers updated on one number.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can IndiaMART enquiries come to WhatsApp?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. This is a common setup. Our team will confirm the best way to connect it for you.\"}},{\"@type\":\"Question\",\"name\":\"Can I message many dealers at once?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Broadcasts reach every opted-in contact, with segments for dealers or regions.\"}},{\"@type\":\"Question\",\"name\":\"Can I share catalogues, price lists and spec sheets?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Send PDFs, images and videos in chat and broadcasts.\"}},{\"@type\":\"Question\",\"name\":\"Can I assign each lead to a sales person?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The shared inbox lets you assign each enquiry to a team member, so follow-ups are not missed.\"}},{\"@type\":\"Question\",\"name\":\"Can I send order and dispatch updates to buyers?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Updates can be sent as approved template messages. Our team will confirm how to connect them to your system.\"}}]}"
+  ]
+ },
+ "template-real-estate.php": {
+  "title": "WhatsApp for real estate | 11za WhatsApp Business API",
+  "desc": "Send brochures, price lists and site-visit slots on WhatsApp the moment a portal or ad lead comes in, and keep every follow-up in one shared inbox.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I send brochures and videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Share PDFs, images, videos and location pins in chat.\"}},{\"@type\":\"Question\",\"name\":\"Can leads from ads and portals come in automatically?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Facebook leads and many portals connect through integrations such as Pabbly or webhooks. Our team will confirm the best setup for yours.\"}},{\"@type\":\"Question\",\"name\":\"Can I confirm and remind site visits on WhatsApp?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Visit slots can be offered in chat, and reminders go out as approved templates before the visit.\"}},{\"@type\":\"Question\",\"name\":\"Can my sales team share one number?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Several team members reply from one number, with each lead assigned so nothing is missed.\"}},{\"@type\":\"Question\",\"name\":\"Can I tell past enquiries about new inventory?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Broadcasts reach opted-in contacts, and you can segment by project or budget.\"}}]}"
+  ]
+ },
+ "template-restaurants.php": {
+  "title": "WhatsApp for restaurants and cafés | 11za WhatsApp Business API",
+  "desc": "Take table bookings and orders on WhatsApp, share your menu automatically, and send offers to customers who already love your food.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can guests order food on WhatsApp?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Order and booking flows can be built in the chatbot. Book a demo to see an example for restaurants.\"}},{\"@type\":\"Question\",\"name\":\"Can guests book a table in chat?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The bot takes booking requests and your team confirms them from the inbox. Reminders can go out before the booking.\"}},{\"@type\":\"Question\",\"name\":\"Can the bot share my menu?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The bot can send the menu as images or a PDF, plus timings and location.\"}},{\"@type\":\"Question\",\"name\":\"Can I send offers to past guests?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Broadcasts reach opted-in contacts with approved message templates.\"}},{\"@type\":\"Question\",\"name\":\"Can I ask guests for feedback after a visit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. A thank-you and feedback message can go to guests after their visit. Replies land in your inbox.\"}}]}"
+  ]
+ },
+ "template-travel.php": {
+  "title": "WhatsApp for travel and tours | 11za WhatsApp Business API",
+  "desc": "Share itineraries, quotes and payment links on WhatsApp, answer trip questions instantly, and keep travellers updated before and during the journey.",
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I share PDFs and photos of packages?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Send PDFs, images and videos in chat.\"}},{\"@type\":\"Question\",\"name\":\"Can I send itineraries and quotes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Itineraries and quotes can be shared as PDFs in chat, and your team can follow up from the shared inbox.\"}},{\"@type\":\"Question\",\"name\":\"Can I send payment links?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Share payment links in chat, including through Razorpay.\"}},{\"@type\":\"Question\",\"name\":\"Can I send departure and pick-up reminders?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Reminders and pick-up details go to travellers as approved template messages.\"}},{\"@type\":\"Question\",\"name\":\"Can several agents handle custom requests on one number?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Team members reply from the shared inbox, and the bot answers common questions first.\"}}]}"
+  ]
+ },
+ "template-integrations.php": {
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is the 11za API documentation public?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Anyone can read it without signing up, and the link is in the website footer.\"}},{\"@type\":\"Question\",\"name\":\"Can I connect my CRM to 11za?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most likely. CRMs and other tools usually connect through Pabbly or webhooks. Book a demo and our team will confirm the best way for your CRM.\"}},{\"@type\":\"Question\",\"name\":\"Can my developers build their own integration?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. They can use the public 11za API to send messages and read events from your own software.\"}}]}"
+  ]
+ }
+}

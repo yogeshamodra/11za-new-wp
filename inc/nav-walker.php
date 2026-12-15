@@ -80,7 +80,6 @@ class ZA_Header_Walker extends Walker_Nav_Menu {
 			}
 			return;
 		}
-
 		// dropdown entry
 		$icons = za_nav_icons();
 		$icon  = '';
