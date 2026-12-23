@@ -27,7 +27,7 @@ get_header();
       <div class="re-stage" role="img" aria-label="Example WhatsApp chat for Manufacturing &amp; B2B">
         <div class="re-chip c1" aria-hidden="true"><i>✓</i><div>All leads in one inbox<small>With 11za</small></div></div>
         <div class="re-phone">
-          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6l6 3v12z"></path></svg></span><div><b>Shree Industries <i>✓</i></b><small>Business account</small></div></div>
+          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6l6 3v12z"></path></svg></span><div><b>Qorvanta Industries <i>✓</i></b><small>Business account</small></div></div>
           <div class="body">
             <div class="m in" data-m>Need quote for 500 units</div>
             <div class="m out" data-m>Thanks for your enquiry! Here is our catalogue and price list. 📘</div>
@@ -62,7 +62,7 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9728;</span><b>9:00 AM</b><small>Morning</small></div>
         <div class="dl-text"><h3><span class="time-inline">9:00 AM</span>Overnight enquiries already have the catalogue</h3><p>Buyers who enquired after hours received the catalogue and a note that sales will follow up.</p><span class="res">Every enquiry acknowledged</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: catalogue sent to a buyer"><div class="hd"><i></i>Apex Industries</div><div class="m in">Please share your catalogue and MOQ for valve fittings.</div><div class="m out">Hello Rajesh, here is our product catalogue. Our sales team will follow up with pricing and MOQ shortly.<small>Product catalogue.pdf</small></div><div class="btns"><span>Request quote</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: catalogue sent to a buyer"><div class="hd"><i></i>Qorvanta Industries</div><div class="m in">Please share your catalogue and MOQ for valve fittings.</div><div class="m out">Hello Rajesh, here is our product catalogue. Our sales team will follow up with pricing and MOQ shortly.<small>Product catalogue.pdf</small></div><div class="btns"><span>Request quote</span></div></div>
       </article>
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9889;</span><b>1:00 PM</b><small>Rush hour</small></div>
@@ -72,7 +72,7 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#127769;</span><b>6:00 PM</b><small>Closing</small></div>
         <div class="dl-text"><h3><span class="time-inline">6:00 PM</span>A broadcast shares price and product updates</h3><p>Dealers receive the updated price list and new product range in a single message.</p><span class="res">Dealers stay updated</span></div>
-        <div class="dl-card" role="img" aria-label="Sample broadcast: updated price list"><div class="hd"><i></i>Apex Industries</div><div class="m out">Hello, our updated price list and new product range are now available. Tap below to view.</div><div class="btns"><span>View price list</span><span>Talk to sales</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample broadcast: updated price list"><div class="hd"><i></i>Qorvanta Industries</div><div class="m out">Hello, our updated price list and new product range are now available. Tap below to view.</div><div class="btns"><span>View price list</span><span>Talk to sales</span></div></div>
       </article>
     </div>
     <p class="dl-note">Sample day for illustration.</p>

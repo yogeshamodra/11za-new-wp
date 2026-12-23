@@ -213,7 +213,7 @@ get_header();
                 <circle cx="9" cy="20" r="1.5" />
                 <circle cx="17" cy="20" r="1.5" />
                 <path d="M3 4h2l2.4 11h10.2L20 8H6.2" />
-              </svg></span><b>Urban Threads</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#25D366"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="uc-body"><div class="uc-card"><div class="uc-ban"><small>New collection</small><strong>LIVE</strong></div><p>Hi Neha,<br><br>Our <b>Festive Collection</b> is here. Enjoy <b>20% off</b> this week.</p><em>Urban Threads</em></div><span class="uc-btn">Shop now</span><span class="uc-btn">Stop promotions</span></div></div></div>
+              </svg></span><b>Velqora Essentials</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#25D366"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="uc-body"><div class="uc-card"><div class="uc-ban"><small>New collection</small><strong>LIVE</strong></div><p>Hi Neha,<br><br>Our <b>Festive Collection</b> is here. Enjoy <b>20% off</b> this week.</p><em>Velqora Essentials</em></div><span class="uc-btn">Shop now</span><span class="uc-btn">Stop promotions</span></div></div></div>
             <div class="pr-uc-body">
               <h3>Sales and launches</h3>
               <p>
@@ -231,7 +231,7 @@ get_header();
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M2 9l10-5 10 5-10 5z" />
                 <path d="M6 11v5c3 2 9 2 12 0v-5" />
-              </svg></span><b>Bright Minds Academy</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#25D366"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="uc-body"><div class="uc-card"><div class="uc-ban"><small>Fee reminder</small><strong>DUE</strong></div><p>Dear parent,<br><br>The <b>second term fee</b> for Aman is due on <b>10th</b>.</p><em>Bright Minds Academy</em></div><span class="uc-btn">Pay fees</span><span class="uc-btn">Contact office</span></div></div></div>
+              </svg></span><b>Zenvora Learning Academy</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#25D366"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="uc-body"><div class="uc-card"><div class="uc-ban"><small>Fee reminder</small><strong>DUE</strong></div><p>Dear parent,<br><br>The <b>second term fee</b> for Aman is due on <b>10th</b>.</p><em>Zenvora Learning Academy</em></div><span class="uc-btn">Pay fees</span><span class="uc-btn">Contact office</span></div></div></div>
             <div class="pr-uc-body">
               <h3>Batch and fee reminders</h3>
               <p>
@@ -264,7 +264,7 @@ get_header();
               </svg><span class="lb">Clinics &amp; hospitals</span><div class="uc-mock"><div class="uc-hd"><span class="uc-av"><svg class="uc-ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="1.6"
                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z" />
-              </svg></span><b>CarePlus Clinic</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#25D366"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="uc-body"><div class="uc-card"><div class="uc-ban"><small>Appointment</small><strong>CONFIRMED</strong></div><p>Hi Riya,<br><br>Your appointment with <b>Dr. Shah</b> is on <b>Friday, 5:00 pm</b>.</p><em>CarePlus Clinic</em></div><span class="uc-btn">Confirm</span><span class="uc-btn">Reschedule</span></div></div></div>
+              </svg></span><b>Avenqor Hospital</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#25D366"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="uc-body"><div class="uc-card"><div class="uc-ban"><small>Appointment</small><strong>CONFIRMED</strong></div><p>Hi Riya,<br><br>Your appointment with <b>Dr. Shah</b> is on <b>Friday, 5:00 pm</b>.</p><em>Avenqor Hospital</em></div><span class="uc-btn">Confirm</span><span class="uc-btn">Reschedule</span></div></div></div>
             <div class="pr-uc-body">
               <h3>Appointment confirmations</h3>
               <p>

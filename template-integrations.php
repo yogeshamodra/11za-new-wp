@@ -254,8 +254,7 @@ get_header();
                 <div class="if-out"><span class="if-o if-wa"><small><img src="<?php echo za_asset( 'images/wapp_iocn.svg' ); ?>" alt=""
                         width="14" height="14">Instant reply</small>Hi Riya, thanks for your interest in Skyline
                     Heights, 2 BHK.</span><span class="if-o"><small><img
-                        src="<?php echo za_asset( 'images/11za_Integration_Logos/telecrm.png' ); ?>" alt="" width="14" height="14">Synced
-                      to CRM</small>New lead added in TeleCRM</span></div>
+                        src="<?php echo za_asset( 'images/11za_Integration_Logos/telecrm.png' ); ?>" alt="" width="14" height="14"></small>New lead added in TeleCRM</span></div>
               </div>
             </div>
             <div class="pr-uc-body">
@@ -284,7 +283,7 @@ get_header();
                         width="14" height="14">Order confirmation</small>Hi Neha, your order #1042 is
                     confirmed.</span><span class="if-o"><small><img
                         src="<?php echo za_asset( 'images/11za_Integration_Logos/bluedart.jpg' ); ?>" alt="" width="14"
-                        height="14">Shipping update</small>Shipped with Blue Dart. Track your parcel.</span></div>
+                        height="14"></small>Shipped with Blue Dart. Track your parcel.</span></div>
               </div>
             </div>
             <div class="pr-uc-body">
@@ -308,8 +307,7 @@ get_header();
                 <div class="if-out"><span class="if-o if-wa"><small><img src="<?php echo za_asset( 'images/wapp_iocn.svg' ); ?>" alt=""
                         width="14" height="14">Instant reply</small>Thanks for your enquiry. Here is our product
                     catalogue (PDF).</span><span class="if-o"><small><img
-                        src="<?php echo za_asset( 'images/11za_Integration_Logos/telecrm.png' ); ?>" alt="" width="14" height="14">Lead in
-                      CRM</small>Enquiry added in TeleCRM</span></div>
+                        src="<?php echo za_asset( 'images/11za_Integration_Logos/telecrm.png' ); ?>" alt="" width="14" height="14"></small>Enquiry added in TeleCRM</span></div>
               </div>
             </div>
             <div class="pr-uc-body">

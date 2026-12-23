@@ -2527,7 +2527,7 @@ footer {
 
 .fcols p {
   color: var(--muted);
-  font-size: .92rem;
+  /* font-size: .92rem; */
   margin-top: 14px;
   max-width: 36ch
 }
@@ -3384,3 +3384,62 @@ footer .fsocial{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
 footer .fsocial a{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;flex:0 0 38px;border-radius:50%;border:1px solid #CDE4D6;background:#fff;color:var(--navy);margin:0;padding:0;transition:background .18s,border-color .18s,transform .18s}
 footer .fsocial a:hover{background:var(--green);border-color:var(--green);color:#fff;transform:translateY(-2px)}
 footer .fsocial a svg{width:18px;height:18px}
+
+/* Lock page scroll while the mobile menu is open */
+html:has(header.top .menu[open]) { overflow: hidden; } /* html only: overflow on body would break the sticky header */
+html:has(header.top .menu[open]) body { overscroll-behavior: none; }
+.menu .mpanel { overscroll-behavior: contain; max-height: calc(100vh - 80px); max-height: calc(100dvh - 80px); }
+
+/* footer partner badges (images instead of text) */
+footer .fbadges { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 14px 0 4px; }
+footer .fbadges img { height: 44px; width: auto; max-width: 100%; object-fit: contain; }
+footer .fbadges img + img { height: 34px; }
+
+/* footer: social + app badges moved to their own bar above the legal line */
+footer .fbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px 24px; margin-top: 28px; padding-top: 22px; border-top: 1px solid #D5EAE0; }
+footer .fbar .fsocial, footer .fbar .fapps { margin-top: 0; }
+footer .fbar .fapps { flex-wrap: wrap; gap: 10px; }
+footer .fbar .fapps .fplay { padding: 8px 14px 8px 12px; border-radius: 12px; }
+footer .fbar .fapps .fplay svg { width: 20px; height: 20px; flex: 0 0 20px; }
+footer .fbar .fapps .fplay span { font-size: .86rem; }
+footer .fbar .fapps .fplay small { font-size: .55rem; }
+footer .fbadges { gap: 18px; margin-top: 16px; }
+footer .fbadges img { height: 72px; }
+footer .fbadges img + img { height: 40px; }
+@media (max-width: 600px) { footer .fbar { flex-direction: column; align-items: flex-start; } }
+footer .fbadges img { width: auto; }
+
+/* footer: balanced column widths and spacing */
+footer { padding-block: 64px 32px; }
+footer .fcols { grid-template-columns: minmax(0, 1.6fr) minmax(0, .9fr) minmax(0, 1.1fr) minmax(0, 1.2fr) minmax(0, .9fr); column-gap: clamp(24px, 3.5vw, 56px); row-gap: 36px; align-items: start; }
+footer .fcols h4 { margin-bottom: 14px; }
+footer .fcols a { padding: 5px 0; line-height: 1.35; }
+footer .fcols p { max-width: 32ch; margin-top: 16px; line-height: 1.6; }
+footer .fbar { margin-top: 40px; }
+footer .legal { margin-top: 22px; padding-top: 18px; border-top: 1px solid #D5EAE0; align-items: center; }
+@media (max-width: 980px) {
+  footer .fcols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  footer .fcols > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  footer { padding-block: 44px 28px; }
+  footer .fcols { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; }
+  footer .legal { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 380px) { footer .fcols { grid-template-columns: 1fr; } }
+
+/* footer tablet: brand on top, the four link columns evenly across (no orphan Company column) */
+@media (min-width: 681px) and (max-width: 980px) {
+  footer .fcols { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 20px; }
+}
+@media (max-width: 680px) {
+  footer .fcols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* footer: slightly larger type */
+footer .fcols a { font-size: 1rem; }
+footer .fcols h4 { font-size: .84rem; }
+footer .fcols p { font-size: 1rem; }
+footer .legal { font-size: 16px; }
+footer .legal a { font-size: inherit; }
+footer .fbar .fapps .fplay span { font-size: .92rem; }

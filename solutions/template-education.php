@@ -26,7 +26,7 @@ get_header();
       <div class="re-stage" role="img" aria-label="Example WhatsApp chat for Education &amp; coaching">
         <div class="re-chip c1" aria-hidden="true"><i>✓</i><div>FAQ chatbot<small>With 11za</small></div></div>
         <div class="re-phone">
-          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"></path><path d="M6 11v5c3 2 9 2 12 0v-5"></path></svg></span><div><b>Bright Minds Academy <i>✓</i></b><small>Business account</small></div></div>
+          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"></path><path d="M6 11v5c3 2 9 2 12 0v-5"></path></svg></span><div><b>Zenvora Learning Academy <i>✓</i></b><small>Business account</small></div></div>
           <div class="body">
             <div class="m in" data-m>Fees for Class 10 batch?</div>
             <div class="m out" data-m>Hi! Our Class 10 batch fee and timings are below. 📚</div>

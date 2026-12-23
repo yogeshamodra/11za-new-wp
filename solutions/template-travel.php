@@ -27,7 +27,7 @@ get_header();
       <div class="re-stage" role="img" aria-label="Example WhatsApp chat for Travel &amp; tours">
         <div class="re-chip c1" aria-hidden="true"><i>✓</i><div>Instant itinerary<small>With 11za</small></div></div>
         <div class="re-phone">
-          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16l20-8-6 12-3-5z"></path><path d="M13 15l-4 3"></path></svg></span><div><b>Wanderlust Tours <i>✓</i></b><small>Business account</small></div></div>
+          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 16l20-8-6 12-3-5z"></path><path d="M13 15l-4 3"></path></svg></span><div><b>Marugam Travels <i>✓</i></b><small>Business account</small></div></div>
           <div class="body">
             <div class="m in" data-m>Goa 4 days package for 4 people?</div>
             <div class="m out" data-m>Hi! Here is our 4-day Goa itinerary with the price for 4 travellers. 🏖️</div>
@@ -62,7 +62,7 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9728;</span><b>9:00 AM</b><small>Morning</small></div>
         <div class="dl-text"><h3><span class="time-inline">9:00 AM</span>Overnight enquiries already have an itinerary and quote</h3><p>Travellers who asked after hours received a sample itinerary and a quote from your team.</p><span class="res">Quotes go out faster</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: itinerary and quote sent"><div class="hd"><i></i>Wanderlust Tours</div><div class="m in">Need a 4-day Goa trip for 2, budget around 30k.</div><div class="m out">Hi Ankit! Here is a 4-day Goa itinerary with a quote for 2 travellers.<small>Goa itinerary.pdf</small></div><div class="btns"><span>Confirm booking</span><span>Customise</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: itinerary and quote sent"><div class="hd"><i></i>Marugam Travels</div><div class="m in">Need a 4-day Goa trip for 2, budget around 30k.</div><div class="m out">Hi Ankit! Here is a 4-day Goa itinerary with a quote for 2 travellers.<small>Goa itinerary.pdf</small></div><div class="btns"><span>Confirm booking</span><span>Customise</span></div></div>
       </article>
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9889;</span><b>1:00 PM</b><small>Rush hour</small></div>
@@ -72,7 +72,7 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#127769;</span><b>6:00 PM</b><small>Closing</small></div>
         <div class="dl-text"><h3><span class="time-inline">6:00 PM</span>Departure reminders go to tomorrow&rsquo;s travellers</h3><p>Pick-up time and trip details are sent the evening before, so travellers arrive prepared.</p><span class="res">Smooth departures</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: departure reminder"><div class="hd"><i></i>Wanderlust Tours</div><div class="m out">Hi Ankit, your Goa trip starts tomorrow. Pick-up is at 6:00 AM from your hotel. Tap below for full trip details.</div><div class="btns"><span>View trip details</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: departure reminder"><div class="hd"><i></i>Marugam Travels</div><div class="m out">Hi Ankit, your Goa trip starts tomorrow. Pick-up is at 6:00 AM from your hotel. Tap below for full trip details.</div><div class="btns"><span>View trip details</span></div></div>
       </article>
     </div>
     <p class="dl-note">Sample day for illustration.</p>

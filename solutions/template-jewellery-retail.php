@@ -27,7 +27,7 @@ get_header();
       <div class="re-stage" role="img" aria-label="Example WhatsApp chat for Jewellery &amp; retail">
         <div class="re-chip c1" aria-hidden="true"><i>✓</i><div>Catalogue broadcasts<small>With 11za</small></div></div>
         <div class="re-phone">
-          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"></path><path d="M2 9h20M12 21L8 9l4-6 4 6z"></path></svg></span><div><b>Rajwadi Jewellers <i>✓</i></b><small>Business account</small></div></div>
+          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"></path><path d="M2 9h20M12 21L8 9l4-6 4 6z"></path></svg></span><div><b>Zervika Jewels <i>✓</i></b><small>Business account</small></div></div>
           <div class="body">
             <div class="m out" data-m>New festive collection is here! Tap to view designs. 💎</div>
             <div class="m in" data-m>Show me gold necklaces</div>
@@ -62,7 +62,7 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9728;</span><b>9:00 AM</b><small>Morning</small></div>
         <div class="dl-text"><h3><span class="time-inline">9:00 AM</span>Overnight design enquiries already have a catalogue</h3><p>Customers who asked about designs after hours received a catalogue and a reply from your team.</p><span class="res">No enquiry missed</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: catalogue sent to a customer"><div class="hd"><i></i>Shree Jewellers</div><div class="m in">Hi, do you have lightweight gold necklace designs?</div><div class="m out">Hi Kavita! Here is our latest necklace catalogue. Our team will share prices shortly.<small>Necklace catalogue.pdf</small></div><div class="btns"><span>Visit store</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: catalogue sent to a customer"><div class="hd"><i></i>Zervika Jewels</div><div class="m in">Hi, do you have lightweight gold necklace designs?</div><div class="m out">Hi Kavita! Here is our latest necklace catalogue. Our team will share prices shortly.<small>Necklace catalogue.pdf</small></div><div class="btns"><span>Visit store</span></div></div>
       </article>
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9889;</span><b>1:00 PM</b><small>Rush hour</small></div>
@@ -72,7 +72,7 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#127769;</span><b>6:00 PM</b><small>Closing</small></div>
         <div class="dl-text"><h3><span class="time-inline">6:00 PM</span>A broadcast shares new designs and the festive offer</h3><p>Past customers hear about new designs and a limited-time offer before the weekend.</p><span class="res">More showroom visits</span></div>
-        <div class="dl-card" role="img" aria-label="Sample broadcast: new festive designs"><div class="hd"><i></i>Shree Jewellers</div><div class="m out">Hi Kavita, new festive designs have arrived at Shree Jewellers. Visit us this weekend for a special making-charge offer.</div><div class="btns"><span>View designs</span><span>Visit store</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample broadcast: new festive designs"><div class="hd"><i></i>Zervika Jewels</div><div class="m out">Hi Kavita, new festive designs have arrived at Zervika Jewels. Visit us this weekend for a special making-charge offer.</div><div class="btns"><span>View designs</span><span>Visit store</span></div></div>
       </article>
     </div>
     <p class="dl-note">Sample day for illustration.</p>

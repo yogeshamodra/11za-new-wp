@@ -25,7 +25,7 @@ get_header();
       <div class="re-stage" role="img" aria-label="Example WhatsApp chat for D2C &amp; e-commerce">
         <div class="re-chip c1" aria-hidden="true"><i>✓</i><div>Cart recovery messages<small>With 11za</small></div></div>
         <div class="re-phone">
-          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"></circle><circle cx="17" cy="20" r="1.5"></circle><path d="M3 4h2l2.4 11h10.2L20 8H6.2"></path></svg></span><div><b>Urban Threads <i>✓</i></b><small>Business account</small></div></div>
+          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"></circle><circle cx="17" cy="20" r="1.5"></circle><path d="M3 4h2l2.4 11h10.2L20 8H6.2"></path></svg></span><div><b>Velqora Essentials <i>✓</i></b><small>Business account</small></div></div>
           <div class="body">
             <div class="m out" data-m>Hi Aman, you left 2 items in your cart. Complete your order today? 🛒</div>
             <div class="m in" data-m>Yes, send the link</div>

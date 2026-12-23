@@ -191,7 +191,7 @@ get_header();
                       fill="none" stroke="#0A8A66" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
                       aria-hidden="true">
                       <path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />
-                    </svg></span><b>Skyline Homes</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24"
+                    </svg></span><b>Qorvexa Estates</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24"
                     aria-hidden="true">
                     <circle cx="12" cy="12" r="11" fill="#25D366" />
                     <path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"
@@ -219,7 +219,7 @@ get_header();
                       fill="none" stroke="#0A8A66" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
                       aria-hidden="true">
                       <path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z" />
-                    </svg></span><b>CarePlus Clinic</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24"
+                    </svg></span><b>Avenqor Hospital</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24"
                     aria-hidden="true">
                     <circle cx="12" cy="12" r="11" fill="#25D366" />
                     <path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"
@@ -251,7 +251,7 @@ get_header();
                       <circle cx="9" cy="20" r="1.5" />
                       <circle cx="17" cy="20" r="1.5" />
                       <path d="M3 4h2l2.4 11h10.2L20 8H6.2" />
-                    </svg></span><b>Urban Threads</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24"
+                    </svg></span><b>Velqora Essentials</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24"
                     aria-hidden="true">
                     <circle cx="12" cy="12" r="11" fill="#25D366" />
                     <path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"
@@ -281,7 +281,7 @@ get_header();
                       aria-hidden="true">
                       <path d="M2 16l20-8-8 14-3-6z" />
                       <path d="M11 16l-4 4" />
-                    </svg></span><b>Wanderlust Tours</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24"
+                    </svg></span><b>Marugam Travels</b><svg class="uc-tk" width="14" height="14" viewBox="0 0 24 24"
                     aria-hidden="true">
                     <circle cx="12" cy="12" r="11" fill="#25D366" />
                     <path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"

@@ -26,7 +26,7 @@ get_header();
       <div class="re-stage" role="img" aria-label="Example WhatsApp chat for Restaurants &amp; cafés">
         <div class="re-chip c1" aria-hidden="true"><i>✓</i><div>Table booking in chat<small>With 11za</small></div></div>
         <div class="re-phone">
-          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M17 3c-2 2-3 5-3 8h3v10"></path></svg></span><div><b>Spice Route Café <i>✓</i></b><small>Business account</small></div></div>
+          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M17 3c-2 2-3 5-3 8h3v10"></path></svg></span><div><b>Thalvanta Restaurant <i>✓</i></b><small>Business account</small></div></div>
           <div class="body">
             <div class="m in" data-m>Table for 4 tonight?</div>
             <div class="m out" data-m>Hi! We have 4 seats at 8 pm. Shall we book it? 🍽️</div>
@@ -61,17 +61,17 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9728;</span><b>9:00 AM</b><small>Morning</small></div>
         <div class="dl-text"><h3><span class="time-inline">9:00 AM</span>Today&rsquo;s bookings are confirmed with a tap</h3><p>Table requests from last night are confirmed, and guests booked for today get a reminder.</p><span class="res">Fewer empty tables</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: table booking reminder"><div class="hd"><i></i>Spice Garden</div><div class="m out">Hi Neha, your table for 4 is booked today at 8:00 PM. Tap below to confirm or change.</div><div class="btns"><span>Confirm</span><span>Change</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: table booking reminder"><div class="hd"><i></i>Thalvanta Restaurant</div><div class="m out">Hi Neha, your table for 4 is booked today at 8:00 PM. Tap below to confirm or change.</div><div class="btns"><span>Confirm</span><span>Change</span></div></div>
       </article>
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9889;</span><b>1:00 PM</b><small>Rush hour</small></div>
         <div class="dl-text"><h3><span class="time-inline">1:00 PM</span>The bot shares the menu and takes bookings</h3><p>While staff serve guests, the bot sends the menu and lets people pick a time to book.</p><span class="res">Staff serve guests, not phones</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: menu and table booking"><div class="hd"><i></i>Spice Garden</div><div class="m in">Do you have a table for 4 tonight?</div><div class="m out">Yes! Here is our menu. Choose a time to book your table.<small>Menu.pdf</small></div><div class="btns"><span>8:00 PM</span><span>9:00 PM</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: menu and table booking"><div class="hd"><i></i>Thalvanta Restaurant</div><div class="m in">Do you have a table for 4 tonight?</div><div class="m out">Yes! Here is our menu. Choose a time to book your table.<small>Menu.pdf</small></div><div class="btns"><span>8:00 PM</span><span>9:00 PM</span></div></div>
       </article>
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#127769;</span><b>6:00 PM</b><small>Closing</small></div>
         <div class="dl-text"><h3><span class="time-inline">6:00 PM</span>A thank-you message brings guests back</h3><p>Everyone who dined today gets a thank-you with an offer for their next visit.</p><span class="res">More repeat guests</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: thank-you message with offer"><div class="hd"><i></i>Spice Garden</div><div class="m out">Thanks for dining at Spice Garden, Neha! Enjoy 10% off on your next visit this week.</div><div class="btns"><span>Book a table</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: thank-you message with offer"><div class="hd"><i></i>Thalvanta Restaurant</div><div class="m out">Thanks for dining at Thalvanta Restaurant, Neha! Enjoy 10% off on your next visit this week.</div><div class="btns"><span>Book a table</span></div></div>
       </article>
     </div>
     <p class="dl-note">Sample day for illustration.</p>

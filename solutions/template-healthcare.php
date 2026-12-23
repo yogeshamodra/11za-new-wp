@@ -27,7 +27,7 @@ get_header();
       <div class="re-stage" role="img" aria-label="Example WhatsApp chat for Clinics &amp; hospitals">
         <div class="re-chip c1" aria-hidden="true"><i>✓</i><div>Appointment bot<small>With 11za</small></div></div>
         <div class="re-phone">
-          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"></path></svg></span><div><b>Care Plus Clinic <i>✓</i></b><small>Business account</small></div></div>
+          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"></path></svg></span><div><b>Avenqor Hospital <i>✓</i></b><small>Business account</small></div></div>
           <div class="body">
             <div class="m in" data-m>Is Dr. Mehta available tomorrow?</div>
             <div class="m out" data-m>Hello! Dr. Mehta has slots at 10 am, 12 pm and 4 pm tomorrow.</div>
@@ -62,17 +62,17 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9728;</span><b>9:00 AM</b><small>Morning</small></div>
         <div class="dl-text"><h3><span class="time-inline">9:00 AM</span>Today&rsquo;s patients get appointment reminders</h3><p>Requests that came in overnight are waiting for you, and patients booked today are reminded to confirm.</p><span class="res">Fewer no-shows</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: appointment reminder with confirm and reschedule"><div class="hd"><i></i>City Clinic</div><div class="m out">Hi Meera, your appointment with Dr. Shah is today at 11:00 AM. Tap below to confirm or reschedule.</div><div class="btns"><span>Confirm</span><span>Reschedule</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: appointment reminder with confirm and reschedule"><div class="hd"><i></i>Avenqor Hospital</div><div class="m out">Hi Meera, your appointment with Dr. Shah is today at 11:00 AM. Tap below to confirm or reschedule.</div><div class="btns"><span>Confirm</span><span>Reschedule</span></div></div>
       </article>
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9889;</span><b>1:00 PM</b><small>Rush hour</small></div>
         <div class="dl-text"><h3><span class="time-inline">1:00 PM</span>Reception answers timing and fee questions instantly</h3><p>The bot replies to common questions so reception can focus on the patients in the room.</p><span class="res">Calmer front desk</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: clinic timings and fee"><div class="hd"><i></i>City Clinic</div><div class="m in">What are the clinic timings and consultation fee?</div><div class="m out">Hi! We are open 9 AM to 7 PM. The consultation fee is &#8377;500. Want to book a slot?</div><div class="btns"><span>Book appointment</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: clinic timings and fee"><div class="hd"><i></i>Avenqor Hospital</div><div class="m in">What are the clinic timings and consultation fee?</div><div class="m out">Hi! We are open 9 AM to 7 PM. The consultation fee is &#8377;500. Want to book a slot?</div><div class="btns"><span>Book appointment</span></div></div>
       </article>
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#127769;</span><b>6:00 PM</b><small>Closing</small></div>
         <div class="dl-text"><h3><span class="time-inline">6:00 PM</span>Follow-up reminders go to patients seen today</h3><p>A thank-you and a follow-up or check-up reminder reach each patient after their visit.</p><span class="res">Better follow-ups</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: follow-up reminder"><div class="hd"><i></i>City Clinic</div><div class="m out">Hi Meera, thank you for visiting us. Your follow-up check-up is due in 2 weeks. Tap below to book your slot.</div><div class="btns"><span>Book follow-up</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: follow-up reminder"><div class="hd"><i></i>Avenqor Hospital</div><div class="m out">Hi Meera, thank you for visiting us. Your follow-up check-up is due in 2 weeks. Tap below to book your slot.</div><div class="btns"><span>Book follow-up</span></div></div>
       </article>
     </div>
     <p class="dl-note">Sample day for illustration.</p>

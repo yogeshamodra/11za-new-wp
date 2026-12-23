@@ -27,7 +27,7 @@ get_header();
       <div class="re-stage" role="img" aria-label="Example WhatsApp chat for Real estate">
         <div class="re-chip c1" aria-hidden="true"><i>📄</i><div>Brochure sent<small>Instantly, on every lead</small></div></div>
         <div class="re-phone">
-          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg></span><div><b>Skyline Homes <i>✓</i></b><small>Business account</small></div></div>
+          <div class="bar"><span class="av"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A8A66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg></span><div><b>Qorvexa Estates <i>✓</i></b><small>Business account</small></div></div>
           <div class="body">
             <div class="m in" data-m>Hi, I saw your 2 BHK ad. Price?</div>
             <div class="m out file" data-m><span class="f">PDF</span><span>Hi Riya! Here is the brochure and price list for our 2 BHK homes. 📄<small>2 BHK brochure.pdf</small></span></div>
@@ -63,7 +63,7 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9728;</span><b>9:00 AM</b><small>Morning</small></div>
         <div class="dl-text"><h3><span class="time-inline">9:00 AM</span>Overnight leads already have their brochure</h3><p>Leads from ad and portal forms got the brochure and a visit slot offer while your team was offline.</p><span class="res">No lead waits</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: brochure sent to a new lead"><div class="hd"><i></i>Skyline Homes</div><div class="m in">Hi, I saw your 2 BHK ad. Price?</div><div class="m out">Hi Riya! Here is the brochure and price list for our 2 BHK homes.<small>2 BHK brochure.pdf</small></div><div class="btns"><span>Book a site visit</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: brochure sent to a new lead"><div class="hd"><i></i>Qorvexa Estates</div><div class="m in">Hi, I saw your 2 BHK ad. Price?</div><div class="m out">Hi Riya! Here is the brochure and price list for our 2 BHK homes.<small>2 BHK brochure.pdf</small></div><div class="btns"><span>Book a site visit</span></div></div>
       </article>
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9889;</span><b>1:00 PM</b><small>Rush hour</small></div>
@@ -73,7 +73,7 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#127769;</span><b>6:00 PM</b><small>Closing</small></div>
         <div class="dl-text"><h3><span class="time-inline">6:00 PM</span>Reminders go out for tomorrow&rsquo;s site visits</h3><p>Buyers confirm or reschedule in one tap, and a broadcast shares new inventory with past enquiries.</p><span class="res">Fewer missed visits</span></div>
-        <div class="dl-card" role="img" aria-label="Sample site-visit reminder with confirm and reschedule buttons"><div class="hd"><i></i>Skyline Homes</div><div class="m out">Hi Riya, your site visit for Skyline Heights is tomorrow at 11:00 AM. Tap below to confirm or reschedule.</div><div class="btns"><span>Confirm</span><span>Reschedule</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample site-visit reminder with confirm and reschedule buttons"><div class="hd"><i></i>Qorvexa Estates</div><div class="m out">Hi Riya, your site visit for Skyline Heights is tomorrow at 11:00 AM. Tap below to confirm or reschedule.</div><div class="btns"><span>Confirm</span><span>Reschedule</span></div></div>
       </article>
     </div>
     <p class="dl-note">Sample day for illustration.</p>
