@@ -27,7 +27,7 @@ get_header();
         </div>
         <div class="price"><b>₹10,000</b><span>+ GST</span></div>
         <p class="eq">About ₹1,667 per month</p>
-        <a class="btn btn-navy" href="https://cal.id/11za/11za-personalized-product-demo" target="_blank" rel="noopener">Get started</a>
+        <a class="btn btn-navy" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Get started</a>
       </div>
 
       <div class="plan best">
@@ -38,7 +38,7 @@ get_header();
         </div>
         <div class="price"><b>₹15,000</b><span>+ GST</span></div>
         <p class="eq">About ₹1,250 per month <span class="save">Save ₹5,000 vs two half-yearly plans</span></p>
-        <a class="btn btn-green" href="https://cal.id/11za/11za-personalized-product-demo" target="_blank" rel="noopener">Get started</a>
+        <a class="btn btn-green" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Get started</a>
       </div>
 
       <div class="plan">
@@ -48,7 +48,7 @@ get_header();
         </div>
         <div class="price"><b>₹50,000</b><span>+ GST</span></div>
         <p class="eq">Scoped with our team</p>
-        <a class="btn btn-navy" href="https://cal.id/11za/11za-personalized-product-demo" target="_blank" rel="noopener">Talk to sales</a>
+        <a class="btn btn-navy" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Talk to sales</a>
       </div>
 
     </div>
@@ -315,7 +315,7 @@ get_header();
         <h2>Not sure which plan fits? <em>Talk to us.</em></h2>
         <p>Book a 1-on-1 demo and we will recommend a plan for your team and your message volume.</p>
         <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.id/11za/11za-personalized-product-demo" target="_blank" rel="noopener">Book a 1-on-1 demo →</a>
+          <a class="btn btn-green" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Book a 1-on-1 demo →</a>
           <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
         </div>
       </div>

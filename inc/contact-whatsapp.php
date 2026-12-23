@@ -68,7 +68,7 @@ function za_whatsapp_send( $name, $phone ) {
 		'templateName'  => defined( 'ZA_11ZA_WA_TEMPLATE' ) ? ZA_11ZA_WA_TEMPLATE : 'website_link',
 		'language'      => 'en',
 		'tags'          => 'website-lead',
-		'buttonValue'   => 'https://cal.id/11za/11za-personalized-product-demo',
+		'buttonValue'   => 'https://cal.com/11za-demo/30min',
 	);
 
 	$res = wp_remote_post( $url, array( 'timeout' => 15, 'body' => $body ) );

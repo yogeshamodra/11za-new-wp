@@ -64,7 +64,7 @@ get_header();
   <div class="container wrap">
     <div class="head center"><span class="eyebrow">Who to reach</span><h2>Pick the right door</h2></div>
     <div class="pr-cards">
-      <article class="pr-card"><span class="n">1</span><h3>Sales and demos</h3><p>See 11za working for your business with a 1-on-1 walkthrough.</p><a class="ct-link" href="https://cal.id/11za/11za-personalized-product-demo" target="_blank" rel="noopener">Book a demo →</a></article>
+      <article class="pr-card"><span class="n">1</span><h3>Sales and demos</h3><p>See 11za working for your business with a 1-on-1 walkthrough.</p><a class="ct-link" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Book a demo →</a></article>
       <article class="pr-card"><span class="n">2</span><h3>Support</h3><p>Already a customer? Message us on WhatsApp with your registered number.</p><a class="ct-link" href="https://wa.me/919726654060" target="_blank" rel="noopener">Chat with support →</a></article>
       <article class="pr-card"><span class="n">3</span><h3>Partnerships</h3><p>Agencies and consultants who want to work with 11za can write to us.</p><a class="ct-link" href="mailto:hello@11za.com?subject=Partnership">Email us →</a></article>
     </div>
@@ -92,7 +92,7 @@ get_header();
         <h2>Rather see it <em>than read about it?</em></h2>
         <p>Book a 1-on-1 demo and we will show it with your business in mind.</p>
         <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.id/11za/11za-personalized-product-demo" target="_blank" rel="noopener">Book a 1-on-1 demo →</a>
+          <a class="btn btn-green" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Book a 1-on-1 demo →</a>
           <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
         </div>
       </div>

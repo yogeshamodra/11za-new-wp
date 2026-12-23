@@ -48,7 +48,7 @@
         ?>
       </nav>
       <div class="nav-cta">
-        <a class="btn btn-green" href="https://cal.id/11za/11za-personalized-product-demo" target="_blank" rel="noopener">Book a demo</a>
+        <a class="btn btn-green" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Book a demo</a>
       </div>
       <details class="menu">
         <summary aria-label="Open menu">
@@ -70,7 +70,7 @@
             )
           );
           ?>
-          <a class="btn btn-green" href="https://cal.id/11za/11za-personalized-product-demo" target="_blank" rel="noopener">Book a demo</a>
+          <a class="btn btn-green" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Book a demo</a>
         </div>
       </details>
     </div>

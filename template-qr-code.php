@@ -32,7 +32,7 @@ get_header();
 </div></section>
 <section class="soft"><div class="container wrap"><div class="head"><span class="eyebrow">How to use it</span><h2>Three steps, under a minute.</h2></div>
 <ol class="tl-steps"><li><span class="n">1</span><div><h3>Enter your number and message</h3><p>Choose your country, type your WhatsApp number and, if you want, a first message such as “Hi, I want the menu.”</p></div></li><li><span class="n">2</span><div><h3>Check the QR code</h3><p>It updates as you type. Scan it with your phone camera to test that the chat opens.</p></div></li><li><span class="n">3</span><div><h3>Download and print</h3><p>Use PNG for websites and social posts, SVG for print. Add it to shop counters, packaging, flyers, invoices and hoardings.</p></div></li></ol></div></section><section><div class="container wrap"><div class="tl-upgrade"><div><span class="eyebrow">Do this at scale</span><h2>Scans turn into chats. Make sure every chat gets answered.</h2><p>11za gives your team a shared inbox on one official WhatsApp number, with auto-replies, chatbots and reports on who replied and who did not.</p></div>
-<div class="acts"><a class="btn btn-green" href="https://cal.id/11za/11za-personalized-product-demo">See 11za in a demo →</a><a class="btn btn-line" href="<?php echo esc_url( home_url( "/signup/" ) ); ?>">Try 11za free</a></div></div></div></section><section class="soft"><div class="container wrap"><div class="head"><span class="eyebrow">Related tools</span><h2>More free WhatsApp tools.</h2></div>
+<div class="acts"><a class="btn btn-green" href="https://cal.com/11za-demo/30min">See 11za in a demo →</a><a class="btn btn-line" href="<?php echo esc_url( home_url( "/signup/" ) ); ?>">Try 11za free</a></div></div></div></section><section class="soft"><div class="container wrap"><div class="head"><span class="eyebrow">Related tools</span><h2>More free WhatsApp tools.</h2></div>
 </div></section>
 <section id="faq"><div class="container wrap"><div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
 <div class="faq"><details><summary>How does a WhatsApp QR code work?</summary><p>The QR code stores a wa.me link. When someone scans it with their phone camera, WhatsApp opens a chat with your number and your pre-filled message.</p></details>
@@ -43,6 +43,6 @@ get_header();
 <details><summary>Can I track how many people scanned it?</summary><p>This free tool does not track scans. With 11za, you can see new chats, who replied and who bought in analytics.</p></details></div></div></section>
 <div class="container wrap"><div class="tl-final"><h2>Put your whole business on <em>1 WhatsApp number.</em></h2>
 <p>See 11za with your own use case in a 1-on-1 demo. Call or WhatsApp <b>+91 97266 54060</b> · Mon – Sat, 10 am – 7 pm.</p>
-<div class="acts"><a class="btn btn-green" href="https://cal.id/11za/11za-personalized-product-demo">Book a 1-on-1 demo →</a><a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a></div></div></div>
+<div class="acts"><a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a><a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a></div></div></div>
 </main>
 <?php get_footer(); ?>

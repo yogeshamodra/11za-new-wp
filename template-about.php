@@ -16,7 +16,7 @@ get_header();
         <p class="lede">11za helps small and growing businesses run sales, support and marketing from one official WhatsApp Business number. We build it in Surat and set it up with every customer.</p>
         <div class="ab-ctas">
           <a class="btn btn-green" href="#contact">Contact us →</a>
-          <a class="btn btn-line" href="https://cal.id/11za/11za-personalized-product-demo" target="_blank" rel="noopener">Book a 1-on-1 demo</a>
+          <a class="btn btn-line" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Book a 1-on-1 demo</a>
         </div>
         <ul class="ab-trust">
           <li>Meta Business Partner</li>
@@ -224,7 +224,7 @@ get_header();
     </div>
     <div class="ab-ctas">
       <a class="btn btn-green" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-      <a class="btn btn-line" href="https://cal.id/11za/11za-personalized-product-demo" target="_blank" rel="noopener">Book a 1-on-1 demo →</a>
+      <a class="btn btn-line" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Book a 1-on-1 demo →</a>
     </div>
   </div>
 </section>
