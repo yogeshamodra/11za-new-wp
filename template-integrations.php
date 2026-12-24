@@ -203,7 +203,7 @@ get_header();
                 <li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#09AF72"
                     stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-                  </svg>Public API documentation</li>
+                  </svg><a href="https://documenter.getpostman.com/view/18616888/2s93m1ZPvX" target="_blank" rel="noopener noreferrer">Public API documentation</a></li>
                 <li><svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#09AF72"
                     stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12.5l4.5 4.5L19 7.5"></path>
@@ -262,7 +262,7 @@ get_header();
               <p>Send new portal and ad leads to WhatsApp instantly, and sync every lead to your CRM.</p>
               <div class="uc-flow"><span class="uc-step"><b>1</b>Meta lead ad / portal lead</span><span
                   class="uc-step"><b>2</b>11za captures lead</span><span class="uc-step"><b>3</b>WhatsApp reply + CRM
-                  sync</span><span class="uc-step"><b>4</b>Agent follows up</span></div>
+                  sync</span><span class="uc-step"><b>4</b>Team member follows up</span></div>
             </div>
           </div>
           <div class="pr-panel" role="tabpanel" id="uc-p1" aria-labelledby="uc-t1" hidden>
@@ -358,7 +358,7 @@ get_header();
         <div class="faq">
           <details>
             <summary>Is the 11za API documentation public?</summary>
-            <p>Yes. Anyone can read it without signing up, and the link is in the website footer.</p>
+            <p>Yes. The 11za API documentation is public. <a href="https://documenter.getpostman.com/view/18616888/2s93m1ZPvX" target="_blank" rel="noopener noreferrer">View API Documentation &rarr;</a></p>
           </details>
           <details>
             <summary>Can I connect my CRM to 11za?</summary>

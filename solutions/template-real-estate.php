@@ -51,7 +51,7 @@ get_header();
     <div class="re-fixes">
       <article class="re-fix re-r"><span class="num">1</span><div class="re-card"><div class="pb"><small>The problem</small><b>Leads go cold within minutes</b></div><div class="mid" aria-hidden="true"><span>→</span></div><div class="fx"><small>With 11za</small><b>Instant brochure on every lead</b><p>New portal and ad leads get the brochure and price list on WhatsApp automatically.</p></div></div></article>
       <article class="re-fix re-r"><span class="num">2</span><div class="re-card"><div class="pb"><small>The problem</small><b>Site visits are booked by phone tag</b></div><div class="mid" aria-hidden="true"><span>→</span></div><div class="fx"><small>With 11za</small><b>Visit slots in chat</b><p>Buyers pick a slot with buttons, and a reminder goes out before the visit.</p></div></div></article>
-      <article class="re-fix re-r"><span class="num">3</span><div class="re-card"><div class="pb"><small>The problem</small><b>Follow-ups live in personal phones</b></div><div class="mid" aria-hidden="true"><span>→</span></div><div class="fx"><small>With 11za</small><b>One shared inbox</b><p>Every agent sees the full history, and each lead is assigned to the right salesperson.</p></div></div></article>
+      <article class="re-fix re-r"><span class="num">3</span><div class="re-card"><div class="pb"><small>The problem</small><b>Follow-ups live in personal phones</b></div><div class="mid" aria-hidden="true"><span>→</span></div><div class="fx"><small>With 11za</small><b>One shared inbox</b><p>Every Team Member sees the full history, and each lead is assigned to the right salesperson.</p></div></div></article>
     </div>
   </div>
 </section>

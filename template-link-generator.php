@@ -38,7 +38,7 @@ get_header();
 <details><summary>Is this WhatsApp link generator free?</summary><p>Yes. It is free, needs no sign-up and runs in your browser. Your number and message are not sent to our servers.</p></details>
 <details><summary>Does the link work with the WhatsApp Business API?</summary><p>Yes. A wa.me link opens a chat with any WhatsApp number, including a WhatsApp Business app number and a number on the official WhatsApp Business API.</p></details>
 <details><summary>Can I put the link in an Instagram bio or Google profile?</summary><p>Yes. Paste it as your website or contact link, or use it as the destination of a website button or ad link.</p></details>
-<details><summary>How do I reply to many customers who use my link?</summary><p>A single phone gets crowded quickly. 11za puts the same number on a shared team inbox so several agents reply, assign chats and see history.</p></details></div></div></section>
+<details><summary>How do I reply to many customers who use my link?</summary><p>A single phone gets crowded quickly. 11za puts the same number on a shared team inbox so several team members reply, assign chats and see history.</p></details></div></div></section>
 <div class="container wrap"><div class="tl-final"><h2>Put your whole business on <em>1 WhatsApp number.</em></h2>
 <p>See 11za with your own use case in a 1-on-1 demo. Call or WhatsApp <b>+91 97266 54060</b> · Mon – Sat, 10 am – 7 pm.</p>
 <div class="acts"><a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a><a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a></div></div></div>

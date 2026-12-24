@@ -5,7 +5,9 @@
   ]
  },
  "template-analytics.php": {
-  "ld": []
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What can I track in 11za Analytics?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Team member response times, reply-pending chats, unresponsive customers, undelivered messages and broadcast results, filtered by team member and date.\"}},{\"@type\":\"Question\",\"name\":\"Can I export reports?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Click any metric card to export the customer list behind that number.\"}},{\"@type\":\"Question\",\"name\":\"How do I find chats that are waiting too long for a reply?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Check the Reply Pending card, filter by team member, then follow up or reassign in one click.\"}}]}"
+  ]
  },
  "template-broadcasts.php": {
   "ld": [
@@ -18,7 +20,9 @@
   ]
  },
  "template-mobile-app.php": {
-  "ld": []
+  "ld": [
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Where can I download the 11za app?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The 11za app is free on Google Play and the App Store.\"}},{\"@type\":\"Question\",\"name\":\"Can I use the same 11za account on mobile and web?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Use your existing 11za login. Chats, notes and assignments stay in sync across app and web.\"}},{\"@type\":\"Question\",\"name\":\"Will I get notified when a new chat comes in?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. You get push notifications for new messages and chats assigned to you.\"}}]}"
+  ]
  },
  "template-shopify.php": {
   "ld": [
@@ -72,12 +76,12 @@
  },
  "template-travel.php": {
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I share PDFs and photos of packages?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Send PDFs, images and videos in chat.\"}},{\"@type\":\"Question\",\"name\":\"Can I send itineraries and quotes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Itineraries and quotes can be shared as PDFs in chat, and your team can follow up from the shared inbox.\"}},{\"@type\":\"Question\",\"name\":\"Can I send payment links?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Share payment links in chat, including through Razorpay.\"}},{\"@type\":\"Question\",\"name\":\"Can I send departure and pick-up reminders?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Reminders and pick-up details go to travellers as approved template messages.\"}},{\"@type\":\"Question\",\"name\":\"Can several agents handle custom requests on one number?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Team members reply from the shared inbox, and the bot answers common questions first.\"}}]}"
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I share PDFs and photos of packages?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Send PDFs, images and videos in chat.\"}},{\"@type\":\"Question\",\"name\":\"Can I send itineraries and quotes?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Itineraries and quotes can be shared as PDFs in chat, and your team can follow up from the shared inbox.\"}},{\"@type\":\"Question\",\"name\":\"Can I send payment links?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Share payment links in chat, including through Razorpay.\"}},{\"@type\":\"Question\",\"name\":\"Can I send departure and pick-up reminders?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Reminders and pick-up details go to travellers as approved template messages.\"}},{\"@type\":\"Question\",\"name\":\"Can several team members handle custom requests on one number?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Team members reply from the shared inbox, and the bot answers common questions first.\"}}]}"
   ]
  },
  "template-integrations.php": {
   "ld": [
-   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is the 11za API documentation public?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Anyone can read it without signing up, and the link is in the website footer.\"}},{\"@type\":\"Question\",\"name\":\"Can I connect my CRM to 11za?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most likely. CRMs and other tools usually connect through Pabbly or webhooks. Book a demo and our team will confirm the best way for your CRM.\"}},{\"@type\":\"Question\",\"name\":\"Can my developers build their own integration?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. They can use the public 11za API to send messages and read events from your own software.\"}}]}"
+   "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is the 11za API documentation public?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The 11za API documentation is public. View it at https://documenter.getpostman.com/view/18616888/2s93m1ZPvX\"}},{\"@type\":\"Question\",\"name\":\"Can I connect my CRM to 11za?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most likely. CRMs and other tools usually connect through Pabbly or webhooks. Book a demo and our team will confirm the best way for your CRM.\"}},{\"@type\":\"Question\",\"name\":\"Can my developers build their own integration?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. They can use the public 11za API to send messages and read events from your own software.\"}}]}"
   ]
  }
 }

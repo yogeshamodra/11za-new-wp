@@ -80,7 +80,7 @@ get_header();
 <section class="pr-sec">
   <div class="container wrap">
     <div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
-    <div class="faq"><details><summary>Can multiple team members use the same WhatsApp number?</summary><p>Yes. Multiple team members can share one number through the 11za shared inbox.</p></details><details><summary>How do I make sure every chat has an owner?</summary><p>Assign conversations to team members, or let them auto-assign to the right person. Each chat then has a clear owner.</p></details><details><summary>Can my team reply from their phones?</summary><p>Yes. The 11za app on Android and iPhone gives them the same shared inbox on the go.</p></details></div>
+    <div class="faq"><details><summary>Can multiple team members use the same WhatsApp number?</summary><p>Yes. Your whole team works from one shared inbox on a single WhatsApp number. Everyone can reply, assign chats and see the full conversation history, without sharing a phone or a login. Up to 10 team members are included free. You can add more team members for an extra fee.</p></details><details><summary>How do I make sure every chat has an owner?</summary><p>Assign conversations to team members, or let them auto-assign to the right person. Each chat then has a clear owner.</p></details><details><summary>Can my team reply from their phones?</summary><p>Yes. The 11za app on Android and iPhone gives them the same shared inbox on the go.</p></details></div>
   </div>
 </section>
 

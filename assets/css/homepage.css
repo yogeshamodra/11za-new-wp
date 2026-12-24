@@ -2180,6 +2180,17 @@ input[type=range] {
   color: var(--muted)
 }
 
+.faq details p a {
+  color: #09AF72;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px
+}
+
+.faq details p a:hover {
+  text-decoration-thickness: 2px
+}
+
 /* final */
 .final {
   background: var(--navy);
