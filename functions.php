@@ -134,6 +134,9 @@ function za_page_seo( $folder = '' ) {
 	if ( ! $folder ) {
 		$tpl = get_page_template_slug( get_queried_object_id() );
 		$tpl = $tpl ? basename( $tpl ) : '';
+		if ( ! $tpl && is_front_page() ) {
+			$tpl = 'front-page.php';
+		}
 		return isset( $all[ $tpl ] ) ? $all[ $tpl ] : array();
 	}
 	return array_filter( $all, function ( $k ) use ( $folder ) {
@@ -205,7 +208,7 @@ add_action(
 	function () {
 		$key  = za_page_key();
 		$meta = za_page_meta();
-		if ( in_array( $key, array( 'product', 'solution', 'integrations' ), true ) ) {
+		if ( in_array( $key, array( 'product', 'solution', 'integrations', 'pricing', 'home' ), true ) ) {
 			$seo = za_page_seo();
 			if ( ! empty( $seo['desc'] ) ) {
 				echo '<meta name="description" content="' . esc_attr( html_entity_decode( $seo['desc'] ) ) . '">' . "\n";
