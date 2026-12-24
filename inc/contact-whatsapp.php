@@ -58,7 +58,7 @@ function za_whatsapp_send( $name, $phone ) {
 	if ( ! defined( 'ZA_11ZA_API_TOKEN' ) || '' === ZA_11ZA_API_TOKEN ) {
 		return array( false, 'ZA_11ZA_API_TOKEN is not defined in wp-config.php' );
 	}
-	$url = defined( 'ZA_11ZA_API_URL' ) ? ZA_11ZA_API_URL : 'https://app.11za.in/apis/template/sendTemplate';
+	$url = defined( 'ZA_11ZA_API_URL' ) ? ZA_11ZA_API_URL : 'https://api.11za.in/apis/template/sendTemplate';
 
 	$body = array(
 		'authToken'     => ZA_11ZA_API_TOKEN,
