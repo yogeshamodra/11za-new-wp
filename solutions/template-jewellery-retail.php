@@ -42,7 +42,7 @@ get_header();
   </div>
 </section>
 
-<div class="re-marquee" aria-hidden="true"><div class="re-track"><span>Catalogue broadcasts</span><span>Quick replies</span><span>Occasion reminders</span><span>New collection</span><span>Occasion greeting</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span><span>Catalogue broadcasts</span><span>Quick replies</span><span>Occasion reminders</span><span>New collection</span><span>Occasion greeting</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span></div></div>
+<?php get_template_part( 'template-parts/trusted-by', null, array( 'industry' => 'jewellery-retail' ) ); ?>
 
 <section class="re-sec">
   <div class="container wrap">
@@ -54,6 +54,8 @@ get_header();
     </div>
   </div>
 </section>
+
+<?php get_template_part( 'template-parts/products-used', null, array( 'items' => array( 'chatbot', 'inbox', 'broadcasts' ) ) ); ?>
 
 <section class="dl-sec">
   <div class="container wrap">
@@ -79,6 +81,9 @@ get_header();
   </div>
 </section>
 
+<?php get_template_part( 'template-parts/cta-mid', null, array( 'industry' => 'jewellery & retail' ) ); ?>
+
+
 <section class="mt-sec">
   <div class="container wrap">
     <div class="mt-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
@@ -103,37 +108,14 @@ get_header();
   </div>
 </section>
 
-<section class="re-sec" style="padding-top:0">
-  <div class="container wrap">
-    <div class="re-price re-r zoom">
-      <div><span class="eyebrow">Pricing</span><h2>Simple plans, full platform.</h2><p>Every plan includes the full 11za platform. Meta’s WhatsApp message charges are billed separately, at cost.</p></div>
-      <ul><li><b>₹10,000 + GST</b><span>Half yearly, 6 months</span></li><li><b>₹15,000 + GST</b><span>Yearly, about ₹1,250 per month</span></li></ul>
-      <a class="btn btn-green" href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>">See all pricing →</a>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/pricing-block' ); ?>
 
-<section class="pr-sec pr-soft">
-  <div class="container wrap">
-    <div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
-    <div class="faq"><details><summary>Can I send photos of designs?</summary><p>Yes. Share images, videos and catalogues in chat and broadcasts.</p></details><details><summary>Can I tell customers about new collections and festive offers?</summary><p>Yes. Broadcasts reach opted-in contacts with approved templates, and you can segment by interest, such as bridal or daily wear.</p></details><details><summary>Can staff answer price and availability from one inbox?</summary><p>Yes. Several team members reply from one number, so showroom and sales staff do not use personal phones.</p></details><details><summary>Can I remind customers of birthdays, anniversaries or savings-scheme dues?</summary><p>Yes. Reminder messages can be sent as templates to opted-in customers. Our team will help set up the lists.</p></details><details><summary>Can I limit messages to interested customers?</summary><p>Yes. Broadcasts go to opted-in contacts, and you can segment them by interest.</p></details></div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/faq' ); ?>
 
-<section class="pr-sec pr-cta">
-  <div class="container wrap">
-    <div class="final">
-      <div style="position:relative;z-index:1">
-        <h2>See 11za for <em>jewellery &amp; retail.</em></h2>
-        <p>Book a 1-on-1 demo and we will show it with your business in mind.</p>
-        <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a>
-          <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/cta-final', null, array(
+  'prefix' => 'See 11za for',
+  'suffix' => '.',
+) ); ?>
 </main>
 
 <?php get_footer(); ?>

@@ -124,6 +124,23 @@ function za_solution_templates() {
  * keyed by template file name). With $folder, only that folder's templates are returned;
  * without it, the entry for the current page.
  */
+/**
+ * FAQ items for a product or solution page, from inc/page-faqs.php (single source for the page and its schema).
+ * With no argument, the current page's template is used. Returns array( array( question, answer ), ... ).
+ */
+function za_page_faqs( $tpl = '' ) {
+	static $all = null;
+	if ( null === $all ) {
+		$file = get_template_directory() . '/inc/page-faqs.php';
+		$all  = file_exists( $file ) ? include $file : array();
+		$all  = is_array( $all ) ? $all : array();
+	}
+	if ( ! $tpl ) {
+		$tpl = basename( (string) get_page_template_slug( get_queried_object_id() ) );
+	}
+	return isset( $all[ $tpl ] ) ? $all[ $tpl ] : array();
+}
+
 function za_page_seo( $folder = '' ) {
 	static $all = null;
 	if ( null === $all ) {
@@ -216,6 +233,23 @@ add_action(
 			foreach ( (array) ( isset( $seo['ld'] ) ? $seo['ld'] : array() ) as $ld ) {
 				echo '<script type="application/ld+json">' . $ld . '</script>' . "\n";
 			}
+			// Product, solution and integrations pages: FAQPage schema is built from the same data as the on-page FAQ.
+			if ( in_array( $key, array( 'product', 'solution', 'integrations' ), true ) ) {
+				$items = array();
+				foreach ( za_page_faqs() as $f ) {
+					$items[] = array(
+						'@type'          => 'Question',
+						'name'           => html_entity_decode( wp_strip_all_tags( $f[0] ), ENT_QUOTES, 'UTF-8' ),
+						'acceptedAnswer' => array(
+							'@type' => 'Answer',
+							'text'  => html_entity_decode( wp_strip_all_tags( $f[1] ), ENT_QUOTES, 'UTF-8' ),
+						),
+					);
+				}
+				if ( $items ) {
+					echo '<script type="application/ld+json">' . wp_json_encode( array( '@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => $items ), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) . '</script>' . "\n";
+				}
+			}
 		}
 		if ( isset( $meta[ $key ] ) ) {
 			echo '<meta name="description" content="' . esc_attr( $meta[ $key ]['desc'] ) . '">' . "\n";
@@ -292,6 +326,7 @@ add_action(
 				$prev = 'za-' . $css;
 			}
 			wp_enqueue_script( 'za-solution-modern', $uri . '/assets/js/solution-modern.js', array(), $ver( 'assets/js/solution-modern.js' ), true );
+			wp_enqueue_script( 'za-solution-aicalls', $uri . '/assets/js/solution-aicalls.js', array(), $ver( 'assets/js/solution-aicalls.js' ), true );
 		}
 
 		if ( 'docs' === $key ) {
@@ -369,6 +404,22 @@ function za_custom_post_types() {
 			'slug'     => 'blue-tick',
 			'icon'     => 'dashicons-yes-alt',
 			'position' => 21,
+			'taxonomy' => array(
+				'name'     => 'blue_tick_industry',
+				'singular' => 'Industry',
+				'plural'   => 'Industries',
+				'slug'     => 'blue-tick-industry',
+				'terms'    => array(
+					'real-estate'       => 'Real estate',
+					'd2c-ecommerce'     => 'D2C & e-commerce',
+					'education'         => 'Education & coaching',
+					'healthcare'        => 'Clinics & hospitals',
+					'manufacturing-b2b' => 'Manufacturing & B2B',
+					'travel'            => 'Travel & tours',
+					'restaurants'       => 'Restaurants & cafés',
+					'jewellery-retail'  => 'Jewellery & retail',
+				),
+			),
 		),
 		'tutorial'    => array(
 			'singular' => 'Tutorial',
@@ -539,6 +590,9 @@ require_once get_template_directory() . '/inc/nav-walker.php';
 
 /** Contact form -> WhatsApp lead message (token lives in wp-config.php). */
 require_once get_template_directory() . "/inc/contact-whatsapp.php";
+
+/** Contact form spam filter. */
+require_once get_template_directory() . '/inc/contact-spam.php';
 
 
 /** 301 redirects from the old site's page addresses. */
@@ -997,3 +1051,20 @@ add_action('rest_api_init', function () {
     ));
 });
 // ******************************************************************* custom functions *************************************************************************************************
+
+/**
+ * URL of the first published page that uses the given page template
+ * (e.g. 'products/template-shopify.php'). Falls back to $fallback path.
+ */
+function za_url_by_template( $template, $fallback = '/' ) {
+	$pages = get_posts( array(
+		'post_type'      => 'page',
+		'post_status'    => 'publish',
+		'posts_per_page' => 1,
+		'fields'         => 'ids',
+		'meta_key'       => '_wp_page_template',
+		'meta_value'     => $template,
+	) );
+	return $pages ? get_permalink( $pages[0] ) : home_url( $fallback );
+}
+

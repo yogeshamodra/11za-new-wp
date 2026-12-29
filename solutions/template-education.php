@@ -42,7 +42,7 @@ get_header();
   </div>
 </section>
 
-<div class="re-marquee" aria-hidden="true"><div class="re-track"><span>FAQ chatbot</span><span>Demo-class booking</span><span>Broadcast announcements</span><span>Demo class reminder</span><span>Fee reminder</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span><span>FAQ chatbot</span><span>Demo-class booking</span><span>Broadcast announcements</span><span>Demo class reminder</span><span>Fee reminder</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span></div></div>
+<?php get_template_part( 'template-parts/trusted-by', null, array( 'industry' => 'education' ) ); ?>
 
 <section class="re-sec">
   <div class="container wrap">
@@ -55,6 +55,8 @@ get_header();
   </div>
 </section>
 
+<?php get_template_part( 'template-parts/products-used', null, array( 'items' => array( 'chatbot', 'broadcasts', 'ai-calls' ) ) ); ?>
+
 <section class="dl-sec">
   <div class="container wrap">
     <div class="dl-head re-r"><span class="eyebrow">A day in the life</span><h2>How a day looks with 11za</h2><p>From the first overnight enquiry to tomorrow&rsquo;s class reminders, here is what runs without you chasing it.</p></div>
@@ -62,7 +64,7 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9728;</span><b>9:00 AM</b><small>Morning</small></div>
         <div class="dl-text"><h3><span class="time-inline">9:00 AM</span>Overnight enquiries already have the fee structure</h3><p>Parents who enquired after hours got the fee details and a free demo class offer while your office was closed.</p><span class="res">No enquiry waits</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: fee structure sent to a parent"><div class="hd"><i></i>Bright Academy</div><div class="m in">Hi, what is the fee for the Class 10 batch?</div><div class="m out">Hi Aman! Here is the fee structure for the Class 10 batch. Want a free demo class?<small>Fee structure.pdf</small></div><div class="btns"><span>Book demo class</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: fee structure sent to a parent"><div class="hd"><i></i>Zenvora Learning Academy</div><div class="m in">Hi, what is the fee for the Class 10 batch?</div><div class="m out">Hi Aman! Here is the fee structure for the Class 10 batch. Want a free demo class?<small>Fee structure.pdf</small></div><div class="btns"><span>Book demo class</span></div></div>
       </article>
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9889;</span><b>1:00 PM</b><small>Rush hour</small></div>
@@ -72,12 +74,16 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#127769;</span><b>6:00 PM</b><small>Closing</small></div>
         <div class="dl-text"><h3><span class="time-inline">6:00 PM</span>Class reminders and fee notices go out</h3><p>Tomorrow&rsquo;s class reminders and upcoming fee-due notices are sent automatically in the evening.</p><span class="res">Fewer missed classes</span></div>
-        <div class="dl-card" role="img" aria-label="Sample class reminder with fee notice"><div class="hd"><i></i>Bright Academy</div><div class="m out">Hi Aman, your Maths class is tomorrow at 5:00 PM. Your April fee is due on the 5th.</div><div class="btns"><span>Pay fee</span><span>Got it</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample class reminder with fee notice"><div class="hd"><i></i>Zenvora Learning Academy</div><div class="m out">Hi Aman, your Maths class is tomorrow at 5:00 PM. Your April fee is due on the 5th.</div><div class="btns"><span>Pay fee</span><span>Got it</span></div></div>
       </article>
     </div>
     <p class="dl-note">Sample day for illustration.</p>
   </div>
 </section>
+
+<?php get_template_part( 'template-parts/cta-mid', null, array( 'industry' => 'education & coaching' ) ); ?>
+
+<?php get_template_part( 'template-parts/ai-calls-block', null, array( 'industry' => 'education' ) ); ?>
 
 <section class="mt-sec">
   <div class="container wrap">
@@ -103,37 +109,14 @@ get_header();
   </div>
 </section>
 
-<section class="re-sec" style="padding-top:0">
-  <div class="container wrap">
-    <div class="re-price re-r zoom">
-      <div><span class="eyebrow">Pricing</span><h2>Simple plans, full platform.</h2><p>Every plan includes the full 11za platform. Meta’s WhatsApp message charges are billed separately, at cost.</p></div>
-      <ul><li><b>₹10,000 + GST</b><span>Half yearly, 6 months</span></li><li><b>₹15,000 + GST</b><span>Yearly, about ₹1,250 per month</span></li></ul>
-      <a class="btn btn-green" href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>">See all pricing →</a>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/pricing-block' ); ?>
 
-<section class="pr-sec pr-soft">
-  <div class="container wrap">
-    <div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
-    <div class="faq"><details><summary>Can I send fee reminders and class notices to parents?</summary><p>Yes. Broadcasts reach every opted-in contact, and you can segment by class or batch. Fee-due notices and class reminders use approved templates.</p></details><details><summary>Can the chatbot answer admission questions?</summary><p>Yes. The bot can share fee structure, course details and demo-class timings, and pass serious enquiries to a counsellor.</p></details><details><summary>Can the bot hand over to a counsellor?</summary><p>Yes. Chats move to the shared inbox with the full history, so the counsellor does not ask again.</p></details><details><summary>Can I share brochures, timetables and recorded lessons?</summary><p>Yes. Share PDFs, images and videos in chat and broadcasts.</p></details><details><summary>Can several counsellors use one institute number?</summary><p>Yes. Many team members reply from one number, with enquiries assigned to a person so none are missed.</p></details></div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/faq' ); ?>
 
-<section class="pr-sec pr-cta">
-  <div class="container wrap">
-    <div class="final">
-      <div style="position:relative;z-index:1">
-        <h2>See 11za for <em>education &amp; coaching.</em></h2>
-        <p>Book a 1-on-1 demo and we will show it with your business in mind.</p>
-        <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a>
-          <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/cta-final', null, array(
+  'prefix' => 'See 11za for',
+  'suffix' => '.',
+) ); ?>
 </main>
 
 <?php get_footer(); ?>

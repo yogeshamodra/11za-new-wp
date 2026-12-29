@@ -277,68 +277,11 @@ get_header();
       </div>
     </section>
 
-    <section class="pr-sec">
-      <div class="container wrap">
-        <div class="head center">
-          <span class="eyebrow">FAQ</span>
-          <h2>Questions, answered.</h2>
-        </div>
-        <div class="faq">
-          <details>
-            <summary>Why do broadcasts need approved templates?</summary>
-            <p>
-              WhatsApp requires a Meta-approved template for any message your
-              business starts. Once a template is approved, you can send it to
-              your customer list.
-            </p>
-          </details>
-          <details>
-            <summary>How many messages can I send per second?</summary>
-            <p>
-              Up to 80 messages a second. Your account starts at 250 and the
-              limit rises gradually depending on your account's health.
-            </p>
-          </details>
-          <details>
-            <summary>Who pays for WhatsApp message charges?</summary>
-            <p>
-              Meta bills WhatsApp conversation charges separately from your
-              11za plan, at Meta's rates. The pricing page lists our plans and
-              gives an estimate of campaign cost.
-            </p>
-          </details>
-          <details>
-            <summary>Will my number get blocked if I send bulk broadcasts?</summary>
-            <p>
-             Not by itself. Meta lowers your messaging limit if many people block or report you, so message only opted-in customers. 11za shows your account health.
-            </p>
-          </details>
-          <details>
-            <summary>Can I send WhatsApp broadcasts to customers who haven't saved my number?</summary>
-            <p>
-             Yes. With the WhatsApp Business API, you can message any opted-in customer, even if they haven't saved your number.
-            </p>
-          </details>
-        </div>
-      </div>
-    </section>
+    <?php get_template_part( 'template-parts/faq', null, array( 'class' => 'pr-sec' ) ); ?>
 
-    <section class="pr-sec pr-cta">
-      <div class="container wrap">
-        <div class="final">
-          <div style="position: relative; z-index: 1">
-            <h2>See Broadcast campaigns <em>on your own use case.</em></h2>
-            <p>
-              Book a 1-on-1 demo and we will show it with your business in
-              mind.
-            </p>
-            <div class="hero-ctas" style="justify-content: center">
-              <a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a>
-              <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+<?php get_template_part( 'template-parts/cta-final', null, array(
+  'prefix' => 'See',
+  'suffix' => 'on your own use case.',
+) ); ?>
   </main>
 <?php get_footer(); ?>

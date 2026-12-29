@@ -40,7 +40,7 @@ get_header();
   </div>
 </section>
 
-<div class="re-marquee" aria-hidden="true"><div class="re-track"><span>Cart recovery messages</span><span>COD confirmation</span><span>Automatic order updates</span><span>COD confirmation</span><span>Order shipped</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span><span>Cart recovery messages</span><span>COD confirmation</span><span>Automatic order updates</span><span>COD confirmation</span><span>Order shipped</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span></div></div>
+<?php get_template_part( 'template-parts/trusted-by', null, array( 'industry' => 'd2c-ecommerce' ) ); ?>
 
 <section class="re-sec">
   <div class="container wrap">
@@ -53,6 +53,8 @@ get_header();
   </div>
 </section>
 
+<?php get_template_part( 'template-parts/products-used', null, array( 'items' => array( 'shopify', 'broadcasts', 'chatbot', 'ai-calls' ) ) ); ?>
+
 <section class="dl-sec">
   <div class="container wrap">
     <div class="dl-head re-r"><span class="eyebrow">A day in the life</span><h2>How a day looks with 11za</h2><p>From last night&rsquo;s COD orders to evening cart recovery, here is what runs without you chasing it.</p></div>
@@ -60,22 +62,26 @@ get_header();
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9728;</span><b>9:00 AM</b><small>Morning</small></div>
         <div class="dl-text"><h3><span class="time-inline">9:00 AM</span>COD orders are confirmed before they ship</h3><p>Last night&rsquo;s COD orders get a confirm-or-cancel message, and unconfirmed ones are flagged for your team.</p><span class="res">Fewer fake COD orders</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: COD order confirmation"><div class="hd"><i></i>Glow Store</div><div class="m out">Hi Riya, your COD order #1042 (&#8377;1,499) is ready to ship. Please confirm to proceed.</div><div class="btns"><span>Confirm</span><span>Cancel</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: COD order confirmation"><div class="hd"><i></i>Velqora Essentials</div><div class="m out">Hi Riya, your COD order #1042 (&#8377;1,499) is ready to ship. Please confirm to proceed.</div><div class="btns"><span>Confirm</span><span>Cancel</span></div></div>
       </article>
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#9889;</span><b>1:00 PM</b><small>Rush hour</small></div>
         <div class="dl-text"><h3><span class="time-inline">1:00 PM</span>Order questions are answered by the bot</h3><p>Where-is-my-order and size questions get instant answers, and tricky ones move to the team inbox.</p><span class="res">Support stays calm</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: order tracking reply"><div class="hd"><i></i>Glow Store</div><div class="m in">Where is my order #1042?</div><div class="m out">Hi Riya! Your order is out for delivery and will reach you today.</div><div class="btns"><span>Track order</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: order tracking reply"><div class="hd"><i></i>Velqora Essentials</div><div class="m in">Where is my order #1042?</div><div class="m out">Hi Riya! Your order is out for delivery and will reach you today.</div><div class="btns"><span>Track order</span></div></div>
       </article>
       <article class="dl-step re-r">
         <div class="dl-time"><span class="dot" aria-hidden="true">&#127769;</span><b>6:00 PM</b><small>Closing</small></div>
         <div class="dl-text"><h3><span class="time-inline">6:00 PM</span>Cart-recovery goes to shoppers who did not buy</h3><p>A friendly reminder and an offer reach customers who left items in their cart today.</p><span class="res">Recover lost sales</span></div>
-        <div class="dl-card" role="img" aria-label="Sample chat: abandoned cart reminder"><div class="hd"><i></i>Glow Store</div><div class="m out">Hi Riya, you left 2 items in your cart. Complete your order today and get free shipping.</div><div class="btns"><span>Complete order</span></div></div>
+        <div class="dl-card" role="img" aria-label="Sample chat: abandoned cart reminder"><div class="hd"><i></i>Velqora Essentials</div><div class="m out">Hi Riya, you left 2 items in your cart. Complete your order today and get free shipping.</div><div class="btns"><span>Complete order</span></div></div>
       </article>
     </div>
     <p class="dl-note">Sample day for illustration.</p>
   </div>
 </section>
+
+<?php get_template_part( 'template-parts/cta-mid', null, array( 'industry' => 'D2C & e-commerce' ) ); ?>
+
+<?php get_template_part( 'template-parts/ai-calls-block', null, array( 'industry' => 'd2c' ) ); ?>
 
 <section class="mt-sec">
   <div class="container wrap">
@@ -101,36 +107,13 @@ get_header();
   </div>
 </section>
 
-<section class="re-sec" style="padding-top:0">
-  <div class="container wrap">
-    <div class="re-price re-r zoom">
-      <div><span class="eyebrow">Pricing</span><h2>Simple plans, full platform.</h2><p>Every plan includes the full 11za platform. Meta’s WhatsApp message charges are billed separately, at cost.</p></div>
-      <ul><li><b>₹10,000 + GST</b><span>Half yearly, 6 months</span></li><li><b>₹15,000 + GST</b><span>Yearly, about ₹1,250 per month</span></li></ul>
-      <a class="btn btn-green" href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>">See all pricing →</a>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/pricing-block' ); ?>
 
-<section class="pr-sec pr-soft">
-  <div class="container wrap">
-    <div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
-    <div class="faq"><details><summary>Can WhatsApp confirm COD orders automatically?</summary><p>Yes. A confirmation message goes to the customer after they order, and unconfirmed COD orders are flagged for your team. See the Shopify &amp; WooCommerce page for how orders connect.</p></details><details><summary>Can I recover abandoned carts on WhatsApp?</summary><p>Yes. With a store integration, cart-recovery messages can be sent to customers who left without buying, using Meta-approved templates.</p></details><details><summary>Can customers track their order on WhatsApp?</summary><p>Yes. Order, shipping and delivery updates can be sent as template messages. Our team will confirm the setup for your store and courier.</p></details><details><summary>Can I send offers without annoying customers?</summary><p>Broadcasts go only to opted-in contacts, and you can segment by past orders or interest so offers stay relevant.</p></details><details><summary>Who pays for the WhatsApp messages?</summary><p>Meta charges for messages separately, at cost. The 11za plan covers the platform itself.</p></details></div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/faq' ); ?>
 
-<section class="pr-sec pr-cta">
-  <div class="container wrap">
-    <div class="final">
-      <div style="position:relative;z-index:1">
-        <h2>See 11za for <em>d2c &amp; e-commerce.</em></h2>
-        <p>Book a 1-on-1 demo and we will show it with your business in mind.</p>
-        <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a>
-          <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/cta-final', null, array(
+  'prefix' => 'See 11za for',
+  'suffix' => '.',
+) ); ?>
 </main>
     <?php get_footer(); ?>

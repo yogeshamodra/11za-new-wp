@@ -350,29 +350,7 @@ get_header();
       </div>
     </section>
 
-    <section class="pr-sec">
-      <div class="container wrap">
-        <div class="head center"><span class="eyebrow">FAQ</span>
-          <h2>Questions, answered.</h2>
-        </div>
-        <div class="faq">
-          <details>
-            <summary>Is the 11za API documentation public?</summary>
-            <p>Yes. The 11za API documentation is public. <a href="https://documenter.getpostman.com/view/18616888/2s93m1ZPvX" target="_blank" rel="noopener noreferrer">View API Documentation &rarr;</a></p>
-          </details>
-          <details>
-            <summary>Can I connect my CRM to 11za?</summary>
-            <p>Yes, through a ready integration, Pabbly, or webhooks and the 11za API. Book a demo and we'll
-suggest the best setup.</p>
-          </details>
-          <details>
-            <summary>Do I need a developer to set up integrations?</summary>
-            <p>No. Shopify, WooCommerce, Razorpay and Shiprocket connect from your 11za dashboard. Only
-custom API integrations need a developer.</p>
-          </details>
-        </div>
-      </div>
-    </section>
+    <?php get_template_part( 'template-parts/faq', null, array( 'class' => 'pr-sec' ) ); ?>
 
     <section class="pr-sec pr-cta">
       <div class="container wrap">

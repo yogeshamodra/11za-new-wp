@@ -42,7 +42,7 @@ get_header();
   </div>
 </section>
 
-<div class="re-marquee" aria-hidden="true"><div class="re-track"><span>Appointment bot</span><span>Appointment reminders</span><span>Follow-up messages</span><span>Appointment reminder</span><span>Follow-up</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span><span>Appointment bot</span><span>Appointment reminders</span><span>Follow-up messages</span><span>Appointment reminder</span><span>Follow-up</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span></div></div>
+<?php get_template_part( 'template-parts/trusted-by', null, array( 'industry' => 'healthcare' ) ); ?>
 
 <section class="re-sec">
   <div class="container wrap">
@@ -54,6 +54,8 @@ get_header();
     </div>
   </div>
 </section>
+
+<?php get_template_part( 'template-parts/products-used', null, array( 'items' => array( 'chatbot', 'broadcasts', 'ai-calls' ) ) ); ?>
 
 <section class="dl-sec">
   <div class="container wrap">
@@ -79,6 +81,10 @@ get_header();
   </div>
 </section>
 
+<?php get_template_part( 'template-parts/cta-mid', null, array( 'industry' => 'clinics & hospitals' ) ); ?>
+
+<?php get_template_part( 'template-parts/ai-calls-block', null, array( 'industry' => 'clinics' ) ); ?>
+
 <section class="mt-sec">
   <div class="container wrap">
     <div class="mt-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
@@ -103,37 +109,14 @@ get_header();
   </div>
 </section>
 
-<section class="re-sec" style="padding-top:0">
-  <div class="container wrap">
-    <div class="re-price re-r zoom">
-      <div><span class="eyebrow">Pricing</span><h2>Simple plans, full platform.</h2><p>Every plan includes the full 11za platform. Meta’s WhatsApp message charges are billed separately, at cost.</p></div>
-      <ul><li><b>₹10,000 + GST</b><span>Half yearly, 6 months</span></li><li><b>₹15,000 + GST</b><span>Yearly, about ₹1,250 per month</span></li></ul>
-      <a class="btn btn-green" href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>">See all pricing →</a>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/pricing-block' ); ?>
 
-<section class="pr-sec pr-soft">
-  <div class="container wrap">
-    <div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
-    <div class="faq"><details><summary>Can patients book appointments without calling?</summary><p>Yes. The appointment bot takes booking requests in chat and passes them to your team.</p></details><details><summary>Can I send appointment and follow-up reminders?</summary><p>Yes. Reminders and check-up follow-ups go out as approved template messages to patients who have opted in.</p></details><details><summary>Is patient information kept private?</summary><p>Messages run on the official WhatsApp Business API. Ask our team how to set up consent and access for your clinic.</p></details><details><summary>Can reception and doctors share one number?</summary><p>Yes. Your team replies from a shared inbox, and chats can be assigned to the right person.</p></details><details><summary>Can patients send reports or prescriptions on chat?</summary><p>Yes. Patients can share photos and PDFs in chat, and your team sees them in the inbox.</p></details></div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/faq' ); ?>
 
-<section class="pr-sec pr-cta">
-  <div class="container wrap">
-    <div class="final">
-      <div style="position:relative;z-index:1">
-        <h2>See 11za for <em>clinics &amp; hospitals.</em></h2>
-        <p>Book a 1-on-1 demo and we will show it with your business in mind.</p>
-        <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a>
-          <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/cta-final', null, array(
+  'prefix' => 'See 11za for',
+  'suffix' => '.',
+) ); ?>
 </main>
 
 <?php get_footer(); ?>

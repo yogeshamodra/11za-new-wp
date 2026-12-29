@@ -42,7 +42,7 @@ get_header();
   </div>
 </section>
 
-<div class="re-marquee" aria-hidden="true"><div class="re-track"><span>All leads in one inbox</span><span>Instant catalogue</span><span>Broadcasts to dealers</span><span>Catalogue on enquiry</span><span>Dealer update</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span><span>All leads in one inbox</span><span>Instant catalogue</span><span>Broadcasts to dealers</span><span>Catalogue on enquiry</span><span>Dealer update</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span></div></div>
+<?php get_template_part( 'template-parts/trusted-by', null, array( 'industry' => 'manufacturing-b2b' ) ); ?>
 
 <section class="re-sec">
   <div class="container wrap">
@@ -54,6 +54,8 @@ get_header();
     </div>
   </div>
 </section>
+
+<?php get_template_part( 'template-parts/products-used', null, array( 'items' => array( 'integrations', 'inbox', 'broadcasts' ), 'labels' => array( 'integrations' => 'Integrations (IndiaMART)' ) ) ); ?>
 
 <section class="dl-sec">
   <div class="container wrap">
@@ -79,6 +81,9 @@ get_header();
   </div>
 </section>
 
+<?php get_template_part( 'template-parts/cta-mid', null, array( 'industry' => 'manufacturing & B2B' ) ); ?>
+
+
 <section class="mt-sec">
   <div class="container wrap">
     <div class="mt-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
@@ -103,37 +108,14 @@ get_header();
   </div>
 </section>
 
-<section class="re-sec" style="padding-top:0">
-  <div class="container wrap">
-    <div class="re-price re-r zoom">
-      <div><span class="eyebrow">Pricing</span><h2>Simple plans, full platform.</h2><p>Every plan includes the full 11za platform. Meta’s WhatsApp message charges are billed separately, at cost.</p></div>
-      <ul><li><b>₹10,000 + GST</b><span>Half yearly, 6 months</span></li><li><b>₹15,000 + GST</b><span>Yearly, about ₹1,250 per month</span></li></ul>
-      <a class="btn btn-green" href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>">See all pricing →</a>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/pricing-block' ); ?>
 
-<section class="pr-sec pr-soft">
-  <div class="container wrap">
-    <div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
-    <div class="faq"><details><summary>Can IndiaMART enquiries come to WhatsApp?</summary><p>Yes. This is a common setup. Our team will confirm the best way to connect it for you.</p></details><details><summary>Can I message many dealers at once?</summary><p>Yes. Broadcasts reach every opted-in contact, with segments for dealers or regions.</p></details><details><summary>Can I share catalogues, price lists and spec sheets?</summary><p>Yes. Send PDFs, images and videos in chat and broadcasts.</p></details><details><summary>Can I assign each lead to a sales person?</summary><p>Yes. The shared inbox lets you assign each enquiry to a team member, so follow-ups are not missed.</p></details><details><summary>Can I send order and dispatch updates to buyers?</summary><p>Yes. Updates can be sent as approved template messages. Our team will confirm how to connect them to your system.</p></details></div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/faq' ); ?>
 
-<section class="pr-sec pr-cta">
-  <div class="container wrap">
-    <div class="final">
-      <div style="position:relative;z-index:1">
-        <h2>See 11za for <em>manufacturing &amp; b2b.</em></h2>
-        <p>Book a 1-on-1 demo and we will show it with your business in mind.</p>
-        <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a>
-          <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/cta-final', null, array(
+  'prefix' => 'See 11za for',
+  'suffix' => '.',
+) ); ?>
 </main>
 
 <?php get_footer(); ?>

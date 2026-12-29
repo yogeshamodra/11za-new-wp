@@ -76,26 +76,11 @@ get_header();
   </div>
 </section>
 
-<section class="pr-sec">
-  <div class="container wrap">
-    <div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
-    <div class="faq"><details><summary>Can I build a chatbot without any coding?</summary><p>Yes. The flow builder is no-code, so your team can create and edit flows visually.</p></details><details><summary>What happens when a customer needs a real person?</summary><p>The chat moves to the shared inbox. Your team member sees the full history and can reply right away.</p></details><details><summary>Will the chatbot reply outside working hours?</summary><p>Yes. It answers instantly at any hour, handles common questions and collects details, then passes the chat to your team when a person is needed.</p></details></div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/faq', null, array( 'class' => 'pr-sec' ) ); ?>
 
-<section class="pr-sec pr-cta">
-  <div class="container wrap">
-    <div class="final">
-      <div style="position:relative;z-index:1">
-        <h2>See Chatbot &amp; flow builder <em>on your own use case.</em></h2>
-        <p>Book a 1-on-1 demo and we will show it with your business in mind.</p>
-        <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a>
-          <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/cta-final', null, array(
+  'prefix' => 'See',
+  'suffix' => 'on your own use case.',
+) ); ?>
 </main>
 <?php get_footer(); ?>

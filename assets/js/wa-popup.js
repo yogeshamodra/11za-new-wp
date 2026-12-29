@@ -25,19 +25,35 @@
     }
     btn.innerHTML = '<img src="' + base + 'images/whatsapp.png" alt="" width="40" height="40" style="width:100%;height:100%;border-radius:50%;display:block">';
 
-    var timer;
-    function show() { clearTimeout(timer); pop.classList.add('open'); }
-    function hide() { timer = setTimeout(function () { pop.classList.remove('open'); }, 300); }
-    if (window.matchMedia('(hover: hover)').matches) {
-      btn.addEventListener('mouseenter', show);
-      btn.addEventListener('mouseleave', hide);
-      pop.addEventListener('mouseenter', show);
-      pop.addEventListener('mouseleave', hide);
+    // The full chat box opens ONLY when the visitor clicks the button.
+    var bub = null;
+    function hideBubble() { if (bub) { bub.classList.remove('open'); } }
+    function markSeen() { try { sessionStorage.setItem('waBubbleSeen', '1'); } catch (err) {} }
+    btn.addEventListener('click', function (e) { e.preventDefault(); hideBubble(); markSeen(); pop.classList.toggle('open'); });
+    document.getElementById('waPopX').addEventListener('click', function () { pop.classList.remove('open'); });
+
+    // Optional gentle prompt: a small bubble next to the button after 30s
+    // (hidden for the session once dismissed or after the chat is opened).
+    var seen = false;
+    try { seen = sessionStorage.getItem('waBubbleSeen') === '1'; } catch (err) {}
+    if (!seen) {
+      var bst = document.createElement('style');
+      bst.textContent = '.wa-bub{position:fixed;right:calc(86px + env(safe-area-inset-right,0px));bottom:calc(28px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:8px;background:#fff;color:#0B1B3A;font:600 14px/1.3 sans-serif;padding:10px 12px 10px 16px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.2);max-width:calc(100vw - 110px);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s}.wa-bub.open{opacity:1;visibility:visible;transform:none}.wa-bub span{cursor:pointer}.wa-bub button{border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:#6b7a90;padding:0 4px}';
+      document.head.appendChild(bst);
+      setTimeout(function () {
+        if (pop.classList.contains('open')) return;
+        bub = document.createElement('div');
+        bub.className = 'wa-bub';
+        bub.innerHTML = '<span>Need help? Chat with us on WhatsApp</span><button type="button" aria-label="Dismiss">&times;</button>';
+        document.body.appendChild(bub);
+        setTimeout(function () { bub.classList.add('open'); }, 50);
+        bub.querySelector('span').addEventListener('click', function () { btn.click(); });
+        bub.querySelector('button').addEventListener('click', function () {
+          hideBubble();
+          try { sessionStorage.setItem('waBubbleSeen', '1'); } catch (err) {}
+        });
+      }, 30000);
     }
-    btn.addEventListener('click', function (e) { e.preventDefault(); pop.classList.toggle('open'); });
-    document.getElementById('waPopX').addEventListener('click', function () { clearTimeout(timer); pop.classList.remove('open'); });
-    // Auto-open on every page load/refresh, 1 second after the page loads
-    setTimeout(show, 1000);
   }
   if (document.readyState === 'complete') init();
   else window.addEventListener('load', init);

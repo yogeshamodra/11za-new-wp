@@ -121,26 +121,12 @@ get_header();
   </div>
 </section>
 
-<section class="pr-sec">
-  <div class="container wrap">
-    <div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
-    <div class="faq"><details><summary>What does the AI voice agent do on a call?</summary><p>It calls a new lead within seconds, asks the qualifying questions you set, and books a visit or demo when the lead is ready. Your team does not have to dial first.</p></details><details><summary>What do we get once the call ends?</summary><p>A summary of the call is added to your shared inbox. If a visit or demo was booked, the lead also gets a WhatsApp confirmation, and your team continues from the summary.</p></details><details><summary>Is AI Calls available to everyone yet?</summary><p>Not yet. AI Calls is new and in early access. Book a demo and our team will confirm availability and details for your business.</p></details></div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/faq', null, array( 'class' => 'pr-sec' ) ); ?>
 
-<section class="pr-sec pr-cta">
-  <div class="container wrap">
-    <div class="final">
-      <div style="position:relative;z-index:1">
-        <h2>See AI Calls <em>on your own use case.</em></h2>
-        <p>Book a 1-on-1 demo and we will show it with your business in mind.</p>
-        <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.com/11za-demo/30min">Get early access →</a>
-          <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/cta-final', null, array(
+  'prefix' => 'See',
+  'suffix' => 'on your own use case.',
+  'btn'    => 'Get early access →',
+) ); ?>
 </main>
 <?php get_footer(); ?>

@@ -43,7 +43,7 @@ get_header();
   </div>
 </section>
 
-<div class="re-marquee" aria-hidden="true"><div class="re-track"><span>Instant brochures</span><span>Price lists on WhatsApp</span><span>Site-visit slots in chat</span><span>Location pins</span><span>Visit reminders</span><span>Shared team inbox</span><span>Auto-assign leads</span><span>Facebook lead ads</span><span>Portal leads via integrations</span><span>Broadcasts for new inventory</span><span>Instant brochures</span><span>Price lists on WhatsApp</span><span>Site-visit slots in chat</span><span>Location pins</span><span>Visit reminders</span><span>Shared team inbox</span><span>Auto-assign leads</span><span>Facebook lead ads</span><span>Portal leads via integrations</span><span>Broadcasts for new inventory</span></div></div>
+<?php get_template_part( 'template-parts/trusted-by', null, array( 'industry' => 'real-estate' ) ); ?>
 
 <section class="re-sec">
   <div class="container wrap">
@@ -51,10 +51,12 @@ get_header();
     <div class="re-fixes">
       <article class="re-fix re-r"><span class="num">1</span><div class="re-card"><div class="pb"><small>The problem</small><b>Leads go cold within minutes</b></div><div class="mid" aria-hidden="true"><span>→</span></div><div class="fx"><small>With 11za</small><b>Instant brochure on every lead</b><p>New portal and ad leads get the brochure and price list on WhatsApp automatically.</p></div></div></article>
       <article class="re-fix re-r"><span class="num">2</span><div class="re-card"><div class="pb"><small>The problem</small><b>Site visits are booked by phone tag</b></div><div class="mid" aria-hidden="true"><span>→</span></div><div class="fx"><small>With 11za</small><b>Visit slots in chat</b><p>Buyers pick a slot with buttons, and a reminder goes out before the visit.</p></div></div></article>
-      <article class="re-fix re-r"><span class="num">3</span><div class="re-card"><div class="pb"><small>The problem</small><b>Follow-ups live in personal phones</b></div><div class="mid" aria-hidden="true"><span>→</span></div><div class="fx"><small>With 11za</small><b>One shared inbox</b><p>Every Team Member sees the full history, and each lead is assigned to the right salesperson.</p></div></div></article>
+      <article class="re-fix re-r"><span class="num">3</span><div class="re-card"><div class="pb"><small>The problem</small><b>Follow-ups live in personal phones</b></div><div class="mid" aria-hidden="true"><span>→</span></div><div class="fx"><small>With 11za</small><b>One shared inbox</b><p>Every team member sees the full history, and each lead is assigned to the right salesperson.</p></div></div></article>
     </div>
   </div>
 </section>
+
+<?php get_template_part( 'template-parts/products-used', null, array( 'items' => array( 'inbox', 'broadcasts', 'ai-calls', 'integrations' ) ) ); ?>
 
 <section class="dl-sec">
   <div class="container wrap">
@@ -80,6 +82,10 @@ get_header();
   </div>
 </section>
 
+<?php get_template_part( 'template-parts/cta-mid', null, array( 'industry' => 'real estate' ) ); ?>
+
+<?php get_template_part( 'template-parts/ai-calls-block', null, array( 'industry' => 'real-estate' ) ); ?>
+
 <section class="mt-sec">
   <div class="container wrap">
     <div class="mt-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
@@ -104,37 +110,14 @@ get_header();
   </div>
 </section>
 
-<section class="re-sec" style="padding-top:0">
-  <div class="container wrap">
-    <div class="re-price re-r zoom">
-      <div><span class="eyebrow">Pricing</span><h2>Simple plans, full platform.</h2><p>Every plan includes the full 11za platform. Meta’s WhatsApp message charges are billed separately, at cost.</p></div>
-      <ul><li><b>₹10,000 + GST</b><span>Half yearly, 6 months</span></li><li><b>₹15,000 + GST</b><span>Yearly, about ₹1,250 per month</span></li></ul>
-      <a class="btn btn-green" href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>">See all pricing →</a>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/pricing-block' ); ?>
 
-<section class="pr-sec pr-soft">
-  <div class="container wrap">
-    <div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
-    <div class="faq"><details><summary>Can I send brochures and videos?</summary><p>Yes. Share PDFs, images, videos and location pins in chat.</p></details><details><summary>Can leads from ads and portals come in automatically?</summary><p>Yes. Facebook leads and many portals connect through integrations such as Pabbly or webhooks. Our team will confirm the best setup for yours.</p></details><details><summary>Can I confirm and remind site visits on WhatsApp?</summary><p>Yes. Visit slots can be offered in chat, and reminders go out as approved templates before the visit.</p></details><details><summary>Can my sales team share one number?</summary><p>Yes. Several team members reply from one number, with each lead assigned so nothing is missed.</p></details><details><summary>Can I tell past enquiries about new inventory?</summary><p>Yes. Broadcasts reach opted-in contacts, and you can segment by project or budget.</p></details></div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/faq' ); ?>
 
-<section class="pr-sec pr-cta">
-  <div class="container wrap">
-    <div class="final">
-      <div style="position:relative;z-index:1">
-        <h2>See 11za for <em>real estate.</em></h2>
-        <p>Book a 1-on-1 demo and we will show it with your business in mind.</p>
-        <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a>
-          <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/cta-final', null, array(
+  'prefix' => 'See 11za for',
+  'suffix' => '.',
+) ); ?>
 </main>
 
 <?php get_footer(); ?>

@@ -77,26 +77,11 @@ get_header();
   </div>
 </section>
 
-<section class="pr-sec">
-  <div class="container wrap">
-    <div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
-    <div class="faq"><details><summary>Can multiple team members use the same WhatsApp number?</summary><p>Yes. Your whole team works from one shared inbox on a single WhatsApp number. Everyone can reply, assign chats and see the full conversation history, without sharing a phone or a login. Up to 10 team members are included free. You can add more team members for an extra fee.</p></details><details><summary>How do I make sure every chat has an owner?</summary><p>Assign conversations to team members, or let them auto-assign to the right person. Each chat then has a clear owner.</p></details><details><summary>Can my team reply from their phones?</summary><p>Yes. The 11za app on Android and iPhone gives them the same shared inbox on the go.</p></details></div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/faq', null, array( 'class' => 'pr-sec' ) ); ?>
 
-<section class="pr-sec pr-cta">
-  <div class="container wrap">
-    <div class="final">
-      <div style="position:relative;z-index:1">
-        <h2>See Shared team inbox <em>on your own use case.</em></h2>
-        <p>Book a 1-on-1 demo and we will show it with your business in mind.</p>
-        <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a>
-          <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/cta-final', null, array(
+  'prefix' => 'See',
+  'suffix' => 'on your own use case.',
+) ); ?>
 </main>
 <?php get_footer(); ?>

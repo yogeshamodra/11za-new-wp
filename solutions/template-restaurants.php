@@ -41,7 +41,7 @@ get_header();
   </div>
 </section>
 
-<div class="re-marquee" aria-hidden="true"><div class="re-track"><span>Table booking in chat</span><span>Automatic menu</span><span>Offer broadcasts</span><span>Booking confirmation</span><span>Weekend offer</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span><span>Table booking in chat</span><span>Automatic menu</span><span>Offer broadcasts</span><span>Booking confirmation</span><span>Weekend offer</span><span>Shared team inbox</span><span>Broadcasts</span><span>Chatbots and auto-replies</span><span>Auto-assign conversations</span><span>Meta-approved templates</span></div></div>
+<?php get_template_part( 'template-parts/trusted-by', null, array( 'industry' => 'restaurants' ) ); ?>
 
 <section class="re-sec">
   <div class="container wrap">
@@ -53,6 +53,8 @@ get_header();
     </div>
   </div>
 </section>
+
+<?php get_template_part( 'template-parts/products-used', null, array( 'items' => array( 'chatbot', 'inbox', 'broadcasts' ) ) ); ?>
 
 <section class="dl-sec">
   <div class="container wrap">
@@ -78,6 +80,9 @@ get_header();
   </div>
 </section>
 
+<?php get_template_part( 'template-parts/cta-mid', null, array( 'industry' => 'restaurants & cafés' ) ); ?>
+
+
 <section class="mt-sec">
   <div class="container wrap">
     <div class="mt-head re-r"><span class="eyebrow">Message templates</span><h2>Ready-to-use message ideas</h2><p>Examples to start from. Every template is submitted to Meta for approval before you can send it.</p></div>
@@ -102,37 +107,14 @@ get_header();
   </div>
 </section>
 
-<section class="re-sec" style="padding-top:0">
-  <div class="container wrap">
-    <div class="re-price re-r zoom">
-      <div><span class="eyebrow">Pricing</span><h2>Simple plans, full platform.</h2><p>Every plan includes the full 11za platform. Meta’s WhatsApp message charges are billed separately, at cost.</p></div>
-      <ul><li><b>₹10,000 + GST</b><span>Half yearly, 6 months</span></li><li><b>₹15,000 + GST</b><span>Yearly, about ₹1,250 per month</span></li></ul>
-      <a class="btn btn-green" href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>">See all pricing →</a>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/pricing-block' ); ?>
 
-<section class="pr-sec pr-soft">
-  <div class="container wrap">
-    <div class="head center"><span class="eyebrow">FAQ</span><h2>Questions, answered.</h2></div>
-    <div class="faq"><details><summary>Can guests order food on WhatsApp?</summary><p>Yes. Order and booking flows can be built in the chatbot. Book a demo to see an example for restaurants.</p></details><details><summary>Can guests book a table in chat?</summary><p>Yes. The bot takes booking requests and your team confirms them from the inbox. Reminders can go out before the booking.</p></details><details><summary>Can the bot share my menu?</summary><p>Yes. The bot can send the menu as images or a PDF, plus timings and location.</p></details><details><summary>Can I send offers to past guests?</summary><p>Yes. Broadcasts reach opted-in contacts with approved message templates.</p></details><details><summary>Can I ask guests for feedback after a visit?</summary><p>Yes. A thank-you and feedback message can go to guests after their visit. Replies land in your inbox.</p></details></div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/faq' ); ?>
 
-<section class="pr-sec pr-cta">
-  <div class="container wrap">
-    <div class="final">
-      <div style="position:relative;z-index:1">
-        <h2>See 11za for <em>restaurants &amp; cafés.</em></h2>
-        <p>Book a 1-on-1 demo and we will show it with your business in mind.</p>
-        <div class="hero-ctas" style="justify-content:flex-start">
-          <a class="btn btn-green" href="https://cal.com/11za-demo/30min">Book a 1-on-1 demo →</a>
-          <a class="btn btn-line" href="https://wa.me/919726654060">Chat on WhatsApp</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<?php get_template_part( 'template-parts/cta-final', null, array(
+  'prefix' => 'See 11za for',
+  'suffix' => '.',
+) ); ?>
 </main>
 
 <?php get_footer(); ?>
