@@ -56,6 +56,9 @@ function za_spam_reason( $post ) {
 	if ( preg_match( '/\.ru$/i', $email ) || preg_match( '/\.ru$/i', $host ) ) {
 		return '.ru email or website';
 	}
+	if ( preg_match( '/(^|\.)11za\.com$/i', $host ) ) {
+		return 'Our own site given as the website';
+	}
 	if ( preg_match( '#https?://|www\.#i', $name ) ) {
 		return 'Link in the name';
 	}
