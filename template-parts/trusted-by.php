@@ -29,10 +29,23 @@ $q = new WP_Query( array(
 if ( ! $q->have_posts() ) {
 	return;
 }
+// Heading per industry; the generic line covers any industry not listed here.
+$labels = array(
+	'd2c-ecommerce'     => 'D2C and e-commerce brands',
+	'education'         => 'Schools, institutes and ed-tech brands',
+	'healthcare'        => 'Hospitals, clinics and healthcare brands',
+	'jewellery-retail'  => 'Jewellers and retail brands',
+	'manufacturing-b2b' => 'Manufacturers and B2B companies',
+	'real-estate'       => 'Developers and real estate firms',
+	'restaurants'       => 'Restaurants and food brands',
+	'travel'            => 'Travel and tour companies',
+);
+$label = isset( $labels[ $industry ] ) ? $labels[ $industry ] : 'Businesses';
 ?>
 <section class="re-trust-by" aria-label="Trusted by">
   <div class="container wrap">
-    <p class="re-trust-lbl">Trusted by businesses blue-tick verified with 11za</p>
+    <p class="re-trust-eyebrow">Our customers</p>
+    <h2 class="re-trust-lbl"><span><?php echo esc_html( $label ); ?></span> that trust 11ZA</h2>
     <ul class="re-trust-logos">
 <?php while ( $q->have_posts() ) : $q->the_post(); ?>
       <li><?php the_post_thumbnail( 'medium', array( 'alt' => get_the_title(), 'loading' => 'lazy', 'width' => 96, 'height' => 96 ) ); ?></li>

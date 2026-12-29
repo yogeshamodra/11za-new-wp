@@ -260,13 +260,16 @@ main>section.re-day:not(.hero) { background-color: #F4FBF7; }
 @media (max-width: 860px) { .re-aic-box { grid-template-columns: 1fr; } }
 
 /* Trusted by strip */
-.re-trust-by { padding-block: clamp(22px, 3vw, 34px); background: #fff; border-bottom: 1px solid #E3F1EA; }
-.re-trust-lbl { margin: 0 0 30px; text-align: center; font-weight: 800; font-size: 1rem; letter-spacing: .06em; text-transform: uppercase; color: #5C6E6A; }
+.re-trust-by { padding-block: clamp(36px, 5vw, 60px); background: linear-gradient(180deg, #F1FAF6 0%, #fff 100%); border-bottom: 1px solid #E3F1EA; }
+.re-trust-eyebrow { display: flex; justify-content: center; align-items: center; gap: 12px; margin: 0 0 10px; font-weight: 800; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: #0A8A66; }
+.re-trust-eyebrow::before, .re-trust-eyebrow::after { content: ""; width: 36px; height: 2px; border-radius: 2px; background: #9ED9C3; }
+.re-trust-by .re-trust-lbl { max-width: 760px; margin: 0 auto 32px; text-align: center; font-weight: 800; font-size: clamp(1.35rem, 2.6vw, 2rem); line-height: 1.25; color: #0F2A24; }
+.re-trust-by .re-trust-lbl span { color: #0A8A66; }
 .re-trust-logos { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px clamp(18px, 3vw, 36px); }
 .re-trust-logos li { display: grid; place-items: center; overflow: hidden; width: 200px; height: 112px; padding: 12px 18px; border-radius: 14px; background: #fff; border: 1px solid #DCEBE4; box-shadow: 0 4px 12px rgba(10,138,102,.06); transition: transform .2s, box-shadow .2s; }
 .re-trust-logos li:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(10,138,102,.12); }
 .re-trust-logos img { display: block; max-width: 164px; max-height: 84px; width: auto !important; height: auto !important; object-fit: contain; }
-@media (max-width: 640px) { .re-trust-lbl { font-size: .86rem; } .re-trust-logos li { width: 140px; height: 82px; } .re-trust-logos img { max-width: 116px; max-height: 60px; } }
+@media (max-width: 640px) { .re-trust-by .re-trust-lbl { margin-bottom: 22px; }.re-trust-logos li { width: 140px; height: 82px; } .re-trust-logos img { max-width: 116px; max-height: 60px; } }
 
 /* Pricing block: copy + buttons on the left, two plan cards on the right */
 .re-price-sec { padding-top: clamp(28px, 4vw, 48px); }
