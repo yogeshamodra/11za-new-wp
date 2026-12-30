@@ -260,16 +260,21 @@ main>section.re-day:not(.hero) { background-color: #F4FBF7; }
 @media (max-width: 860px) { .re-aic-box { grid-template-columns: 1fr; } }
 
 /* Trusted by strip */
-.re-trust-by { padding-block: clamp(36px, 5vw, 60px); background: linear-gradient(180deg, #F1FAF6 0%, #fff 100%); border-bottom: 1px solid #E3F1EA; }
-.re-trust-eyebrow { display: flex; justify-content: center; align-items: center; gap: 12px; margin: 0 0 10px; font-weight: 800; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: #0A8A66; }
-.re-trust-eyebrow::before, .re-trust-eyebrow::after { content: ""; width: 36px; height: 2px; border-radius: 2px; background: #9ED9C3; }
-.re-trust-by .re-trust-lbl { max-width: 760px; margin: 0 auto 32px; text-align: center; font-weight: 800; font-size: clamp(1.35rem, 2.6vw, 2rem); line-height: 1.25; color: #0F2A24; }
-.re-trust-by .re-trust-lbl span { color: #0A8A66; }
-.re-trust-logos { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px clamp(18px, 3vw, 36px); }
-.re-trust-logos li { display: grid; place-items: center; overflow: hidden; width: 200px; height: 112px; padding: 12px 18px; border-radius: 14px; background: #fff; border: 1px solid #DCEBE4; box-shadow: 0 4px 12px rgba(10,138,102,.06); transition: transform .2s, box-shadow .2s; }
-.re-trust-logos li:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(10,138,102,.12); }
-.re-trust-logos img { display: block; max-width: 164px; max-height: 84px; width: auto !important; height: auto !important; object-fit: contain; }
-@media (max-width: 640px) { .re-trust-by .re-trust-lbl { margin-bottom: 22px; }.re-trust-logos li { width: 140px; height: 82px; } .re-trust-logos img { max-width: 116px; max-height: 60px; } }
+.re-trust-by { padding-block: clamp(44px, 6vw, 76px); background: #EEF8F4; }
+.re-trust-eyebrow { width: fit-content; margin: 0 auto 16px; padding: 6px 16px; border-radius: 999px; background: #0A8A66; color: #fff; font-weight: 800; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; }
+.re-trust-by .re-trust-lbl { max-width: 900px; margin: 0 auto 40px; text-align: center; font-weight: 800; font-size: clamp(1.55rem, 3.2vw, 2.5rem); line-height: 1.25; letter-spacing: -.015em; color: #0F2A24; }
+.re-trust-by .re-trust-brands { display: block; width: fit-content; max-width: 100%; margin-inline: auto; padding-inline: 6px; color: #0F2A24; text-wrap: balance; background: linear-gradient(transparent 66%, #BDEBD8 66%, #BDEBD8 92%, transparent 92%); }
+.re-trust-by .re-trust-verified { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 14px; font-size: clamp(.95rem, 1.6vw, 1.15rem); font-weight: 600; line-height: 1.4; letter-spacing: 0; color: #4A665E; }
+.re-trust-tick { flex: none; width: 34px; height: 34px; padding: 3px; border-radius: 50%; background: #E3F3FF; animation: re-trust-glow 2s ease-out infinite; }
+@keyframes re-trust-glow { 0% { box-shadow: 0 0 0 0 rgba(0,149,246,.45); } 70%, 100% { box-shadow: 0 0 0 10px rgba(0,149,246,0); } }
+@media (prefers-reduced-motion: reduce) { .re-trust-tick { animation: none; } }
+.re-trust-logos { list-style: none; margin: 0; padding: 0; display: flex; justify-content: center; align-items: stretch; flex-wrap: wrap; gap: clamp(16px, 2.4vw, 28px); }
+.re-trust-logos li { display: flex; flex-direction: column; overflow: hidden; width: 250px; border-radius: 20px; background: #fff; box-shadow: 0 2px 4px rgba(15,42,36,.04), 0 16px 36px rgba(15,42,36,.08); border-bottom: 4px solid #0A8A66; transition: transform .25s, box-shadow .25s; }
+.re-trust-logos li:hover { transform: translateY(-6px); box-shadow: 0 24px 44px rgba(10,138,102,.18); }
+.re-trust-logo { display: grid; place-items: center; height: 150px; padding: 22px; }
+.re-trust-logos img { display: block; max-width: 180px; max-height: 106px; width: auto !important; height: auto !important; object-fit: contain; border-radius: 8px; }
+.re-trust-name { margin: auto 0 0; padding: 13px 14px; border-top: 1px solid #E6F2ED; text-align: center; font-weight: 700; font-size: .92rem; line-height: 1.35; color: #0F2A24; }
+@media (max-width: 640px) { .re-trust-by .re-trust-lbl { margin-bottom: 26px; } .re-trust-logos { gap: 12px; } .re-trust-logos li { width: calc(50% - 6px); border-radius: 14px; } .re-trust-logo { height: 100px; padding: 12px; } .re-trust-logos img { max-width: 100%; max-height: 68px; } .re-trust-name { padding: 10px 8px; font-size: .8rem; } }
 
 /* Pricing block: copy + buttons on the left, two plan cards on the right */
 .re-price-sec { padding-top: clamp(28px, 4vw, 48px); }
