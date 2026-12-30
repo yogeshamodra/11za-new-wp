@@ -2597,7 +2597,8 @@ footer {
 .wa-float {
   position: fixed;
   right: calc(18px + env(safe-area-inset-right, 0px));
-  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  /* 86px keeps the button above the reCAPTCHA v3 badge (bottom-right, 60px tall). */
+  bottom: calc(86px + env(safe-area-inset-bottom, 0px));
   z-index: 50;
   width: 58px;
   height: 58px;
