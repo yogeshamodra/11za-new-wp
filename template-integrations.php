@@ -246,15 +246,15 @@ get_header();
               </svg><span class="lb">Real estate</span>
               <div class="int-flow" role="img" aria-label="Integration flow">
                 <div class="if-src"><span class="if-n"><img src="<?php echo za_asset( 'images/11za_Integration_Logos/meta-leads.png' ); ?>"
-                      alt="" loading="lazy"><b>Meta Lead Ads</b></span><span class="if-n"><img
-                      src="<?php echo za_asset( 'images/11za_Integration_Logos/inbound-webhook.png' ); ?>" alt=""
+                      alt="Meta Lead Ads" loading="lazy"><b>Meta Lead Ads</b></span><span class="if-n"><img
+                      src="<?php echo za_asset( 'images/11za_Integration_Logos/inbound-webhook.png' ); ?>" alt="Inbound webhook"
                       loading="lazy"><b>Property portals</b></span></div><span class="if-c"
                   aria-hidden="true"><i></i></span><span class="if-hub"><img src="<?php echo za_asset( 'images/11ZA_logo.png' ); ?>"
                     alt="11za"></span><span class="if-c" aria-hidden="true"><i></i></span>
-                <div class="if-out"><span class="if-o if-wa"><small><img src="<?php echo za_asset( 'images/wapp_iocn.svg' ); ?>" alt=""
+                <div class="if-out"><span class="if-o if-wa"><small><img src="<?php echo za_asset( 'images/wapp_iocn.svg' ); ?>" alt="WhatsApp"
                         width="14" height="14">Instant reply</small>Hi Riya, thanks for your interest in Skyline
                     Heights, 2 BHK.</span><span class="if-o"><small><img
-                        src="<?php echo za_asset( 'images/11za_Integration_Logos/telecrm.png' ); ?>" alt="" width="14" height="14"></small>New lead added in TeleCRM</span></div>
+                        src="<?php echo za_asset( 'images/11za_Integration_Logos/telecrm.png' ); ?>" alt="TeleCRM" width="14" height="14"></small>New lead added in TeleCRM</span></div>
               </div>
             </div>
             <div class="pr-uc-body">
@@ -274,15 +274,15 @@ get_header();
               </svg><span class="lb">D2C &amp; e-commerce</span>
               <div class="int-flow" role="img" aria-label="Integration flow">
                 <div class="if-src"><span class="if-n"><img src="<?php echo za_asset( 'images/11za_Integration_Logos/shopify.png' ); ?>"
-                      alt="" loading="lazy"><b>Shopify</b></span><span class="if-n"><img
-                      src="<?php echo za_asset( 'images/11za_Integration_Logos/woocommerce.png' ); ?>" alt=""
+                      alt="Shopify" loading="lazy"><b>Shopify</b></span><span class="if-n"><img
+                      src="<?php echo za_asset( 'images/11za_Integration_Logos/woocommerce.png' ); ?>" alt="WooCommerce"
                       loading="lazy"><b>WooCommerce</b></span></div><span class="if-c"
                   aria-hidden="true"><i></i></span><span class="if-hub"><img src="<?php echo za_asset( 'images/11ZA_logo.png' ); ?>"
                     alt="11za"></span><span class="if-c" aria-hidden="true"><i></i></span>
-                <div class="if-out"><span class="if-o if-wa"><small><img src="<?php echo za_asset( 'images/wapp_iocn.svg' ); ?>" alt=""
+                <div class="if-out"><span class="if-o if-wa"><small><img src="<?php echo za_asset( 'images/wapp_iocn.svg' ); ?>" alt="WhatsApp"
                         width="14" height="14">Order confirmation</small>Hi Neha, your order #1042 is
                     confirmed.</span><span class="if-o"><small><img
-                        src="<?php echo za_asset( 'images/11za_Integration_Logos/bluedart.jpg' ); ?>" alt="" width="14"
+                        src="<?php echo za_asset( 'images/11za_Integration_Logos/bluedart.jpg' ); ?>" alt="Blue Dart" width="14"
                         height="14"></small>Shipped with Blue Dart. Track your parcel.</span></div>
               </div>
             </div>
@@ -301,13 +301,13 @@ get_header();
               </svg><span class="lb">Manufacturing &amp; B2B</span>
               <div class="int-flow" role="img" aria-label="Integration flow">
                 <div class="if-src"><span class="if-n"><img src="<?php echo za_asset( 'images/11za_Integration_Logos/indiamart.png' ); ?>"
-                      alt="" loading="lazy"><b>IndiaMART enquiry</b></span></div><span class="if-c"
+                      alt="IndiaMART" loading="lazy"><b>IndiaMART enquiry</b></span></div><span class="if-c"
                   aria-hidden="true"><i></i></span><span class="if-hub"><img src="<?php echo za_asset( 'images/11ZA_logo.png' ); ?>"
                     alt="11za"></span><span class="if-c" aria-hidden="true"><i></i></span>
-                <div class="if-out"><span class="if-o if-wa"><small><img src="<?php echo za_asset( 'images/wapp_iocn.svg' ); ?>" alt=""
+                <div class="if-out"><span class="if-o if-wa"><small><img src="<?php echo za_asset( 'images/wapp_iocn.svg' ); ?>" alt="WhatsApp"
                         width="14" height="14">Instant reply</small>Thanks for your enquiry. Here is our product
                     catalogue (PDF).</span><span class="if-o"><small><img
-                        src="<?php echo za_asset( 'images/11za_Integration_Logos/telecrm.png' ); ?>" alt="" width="14" height="14"></small>Enquiry added in TeleCRM</span></div>
+                        src="<?php echo za_asset( 'images/11za_Integration_Logos/telecrm.png' ); ?>" alt="TeleCRM" width="14" height="14"></small>Enquiry added in TeleCRM</span></div>
               </div>
             </div>
             <div class="pr-uc-body">
@@ -326,12 +326,12 @@ get_header();
               </svg><span class="lb">Education &amp; coaching</span>
               <div class="int-flow" role="img" aria-label="Integration flow">
                 <div class="if-src"><span class="if-n"><img src="<?php echo za_asset( 'images/11za_Integration_Logos/pabbly.png' ); ?>"
-                      alt="" loading="lazy"><b>Website form</b></span><span class="if-n"><img
-                      src="<?php echo za_asset( 'images/11za_Integration_Logos/meta-leads.png' ); ?>" alt="" loading="lazy"><b>Ad
+                      alt="Pabbly" loading="lazy"><b>Website form</b></span><span class="if-n"><img
+                      src="<?php echo za_asset( 'images/11za_Integration_Logos/meta-leads.png' ); ?>" alt="Meta Lead Ads" loading="lazy"><b>Ad
                       leads</b></span></div><span class="if-c" aria-hidden="true"><i></i></span><span
                   class="if-hub"><img src="<?php echo za_asset( 'images/11ZA_logo.png' ); ?>" alt="11za"></span><span class="if-c"
                   aria-hidden="true"><i></i></span>
-                <div class="if-out"><span class="if-o if-wa"><small><img src="<?php echo za_asset( 'images/wapp_iocn.svg' ); ?>" alt=""
+                <div class="if-out"><span class="if-o if-wa"><small><img src="<?php echo za_asset( 'images/wapp_iocn.svg' ); ?>" alt="WhatsApp"
                         width="14" height="14">Course brochure</small>Hi Aman, here is the JEE course
                     brochure.</span><span class="if-o"><small>Counsellor assigned</small>Lead assigned to a
                     counsellor</span></div>

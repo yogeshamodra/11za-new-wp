@@ -365,9 +365,9 @@ add_action(
 		}
 
 		if ( 'home' === $key ) {
-			wp_enqueue_script( 'za-ai-voice', $uri . '/assets/js/ai-voice.js', array(), $ver( 'assets/js/ai-voice.js' ), true );
-			wp_add_inline_script( 'za-ai-voice', 'window.ZA = ' . wp_json_encode( array( 'themeUrl' => $uri ) ) . ';', 'before' );
-			wp_enqueue_script( 'za-main', $uri . '/assets/js/main.js', array( 'za-ai-voice' ), $ver( 'assets/js/main.js' ), true );
+			wp_enqueue_script( 'za-ai-calls', $uri . '/assets/js/ai-calls.js', array(), $ver( 'assets/js/ai-calls.js' ), true );
+			wp_enqueue_script( 'za-main', $uri . '/assets/js/main.js', array(), $ver( 'assets/js/main.js' ), true );
+			wp_add_inline_script( 'za-main', 'window.ZA = ' . wp_json_encode( array( 'themeUrl' => $uri ) ) . ';', 'before' );
 		}
 	},
 	20

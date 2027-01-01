@@ -11,7 +11,7 @@ get_header();
       <div class="container wrap">
         <span class="badge"><img src="<?php echo za_asset('images/whatsapp.png'); ?>" alt="WhatsApp" width="24" height="24" />Official
           WhatsApp Business API
-          <img src="<?php echo za_asset('images/meta.png'); ?>" alt="" width="24" height="24" /></span>
+          <img src="<?php echo za_asset('images/meta.png'); ?>" alt="Meta" width="24" height="24" /></span>
         <h1>
           1 WhatsApp number that
           <span class="rot" aria-live="off"><span id="rotText">puts your whole team on one inbox.</span><span
@@ -99,12 +99,8 @@ get_header();
                       <i></i><i class="b"></i><i></i><i class="b"></i>
                     </div>
                   </div>
-                  <div class="lab">
-                    Shared team inbox<small>Drop <code>inbox.png</code> in assets/images · 1600 ×
-                      1000</small>
-                  </div>
                   <video src="<?php echo za_asset('video/inbox.mp4'); ?>" muted="" loop="" playsinline="" preload="auto"
-                    aria-label="11za Team inbox demo"></video>
+                    aria-label="11za shared team inbox with a customer chat assigned to the support team"></video>
                 </div>
                 <div class="shot" data-shot="broadcasts">
                   <div class="ph" aria-hidden="true">
@@ -135,12 +131,8 @@ get_header();
                       <i></i><i class="b"></i><i></i><i class="b"></i>
                     </div>
                   </div>
-                  <div class="lab">
-                    Broadcast campaigns<small>Drop <code>broadcasts.png</code> in assets/screenshots
-                      · 1600 × 1000</small>
-                  </div>
                   <video src="<?php echo za_asset('video/broadcast.mp4'); ?>" muted="" loop="" playsinline="" preload="metadata"
-                    aria-label="11za Broadcasts demo"></video>
+                    aria-label="11za broadcast report showing sent, delivered, seen and responded counts for a festive offer"></video>
                 </div>
                 <div class="shot" data-shot="chatbot">
                   <div class="ph" aria-hidden="true">
@@ -171,12 +163,8 @@ get_header();
                       <i></i><i class="b"></i><i></i><i class="b"></i>
                     </div>
                   </div>
-                  <div class="lab">
-                    Chatbot &amp; flow builder<small>Drop <code>chatbot.png</code> in assets/images · 1600 ×
-                      1000</small>
-                  </div>
                   <video src="<?php echo za_asset('video/chatbot.webm'); ?>" muted="" loop="" playsinline="" preload="metadata"
-                    aria-label="11za Chatbots demo"></video>
+                    aria-label="11za chatbot flow builder replying to a customer with a welcome message and options"></video>
                 </div>
                 <div class="shot" data-shot="analytics">
                   <div class="ph" aria-hidden="true">
@@ -207,12 +195,8 @@ get_header();
                       <i></i><i class="b"></i><i></i><i class="b"></i>
                     </div>
                   </div>
-                  <div class="lab">
-                    Analytics dashboard<small>Drop <code>analytics.png</code> in assets/images · 1600
-                      × 1000</small>
-                  </div>
                   <video src="<?php echo za_asset('video/analitics.mp4'); ?>" muted="" loop="" playsinline="" preload="metadata"
-                    aria-label="11za Analytics demo"></video>
+                    aria-label="11za analytics dashboard with unread, reply pending, active chat and new customer counts"></video>
                 </div>
               </div>
             </div>
@@ -235,8 +219,8 @@ get_header();
     <div class="proof">
       <div class="container wrap">
         <p class="k d-flex align-items-center justify-content-center gap-2">
-          <img src="<?php echo za_asset('images/wapp_iocn.svg'); ?>" />Blue-tick verified on
-          WhatsApp with 11za<img class="w-30 sm-hidden" src="<?php echo za_asset('images/ic_badge.svg'); ?>" alt="" />
+          <img src="<?php echo za_asset('images/wapp_iocn.svg'); ?>" alt="WhatsApp" />Blue-tick verified on
+          WhatsApp with 11za<img class="w-30 sm-hidden" src="<?php echo za_asset('images/ic_badge.svg'); ?>" alt="Verified badge" />
         </p>
       </div>
       <div class="container wrap">
@@ -440,11 +424,7 @@ get_header();
                     <i></i><i class="b"></i><i></i><i class="b"></i>
                   </div>
                 </div>
-                <div class="lab">
-                  Shared team inbox<small>Drop <code>inbox.png</code> in assets/images · 1600 ×
-                    1000</small>
-                </div>
-                <img src="<?php echo za_asset('images/inbox.png'); ?>" alt="11za Shared team inbox" loading="lazy" decoding="async" />
+                <img src="<?php echo za_asset('images/inbox.png'); ?>" alt="11za shared team inbox where a late night enquiry gets a bot reply and is assigned to a sales agent" loading="lazy" decoding="async" />
               </div>
             </div>
           </div>
@@ -457,7 +437,7 @@ get_header();
                     <circle cx="17.5" cy="9" r="2.5"></circle>
                     <path d="M17 14.2c2.6.3 4.5 2.4 4.5 5.3"></path>
                   </svg></i>Support</span>
-              <h3>Many Team members. One number. Full history.</h3>
+              <h3>Many team members. One number. Full history.</h3>
               <p>
                 Your whole team works from one shared inbox with roles, notes
                 and permissions. Nobody leaves with your chats.
@@ -479,7 +459,7 @@ get_header();
                   <svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#09AF72"
                     stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-                  </svg>One customer, multiple Team Members
+                  </svg>One customer, multiple team members
                 </li>
               </ul>
             </div>
@@ -513,11 +493,7 @@ get_header();
                     <i></i><i class="b"></i><i></i><i class="b"></i>
                   </div>
                 </div>
-                <div class="lab">
-                  Team roles &amp; permissions<small>Drop <code>team-roles.png</code> in assets/images · 1600
-                    × 1000</small>
-                </div>
-                <img src="<?php echo za_asset('images/team-roles.png'); ?>" alt="11za Team roles &amp; permissions" loading="lazy"
+                <img src="<?php echo za_asset('images/team-roles.png'); ?>" alt="11za team members list with administrator, sales and support roles" loading="lazy"
                   decoding="async" />
               </div>
             </div>
@@ -585,11 +561,7 @@ get_header();
                     <i></i><i class="b"></i><i></i><i class="b"></i>
                   </div>
                 </div>
-                <div class="lab">
-                  Chatbot &amp; flow builder<small>Drop <code>chatbot.png</code> in assets/images · 1600 ×
-                    1000</small>
-                </div>
-                <img src="<?php echo za_asset('images/chatbot.png'); ?>" alt="11za Chatbot &amp; flow builder" loading="lazy"
+                <img src="<?php echo za_asset('images/chatbot.png'); ?>" alt="11za chatbot flow for a Diwali offer with a message preview and campaign report" loading="lazy"
                   decoding="async" />
               </div>
             </div>
@@ -610,7 +582,7 @@ get_header();
                   <svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#09AF72"
                     stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-                  </svg>Team Member response times and workload
+                  </svg>Team member response times and workload
                 </li>
                 <li>
                   <svg class="ck" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#09AF72"
@@ -656,11 +628,7 @@ get_header();
                     <i></i><i class="b"></i><i></i><i class="b"></i>
                   </div>
                 </div>
-                <div class="lab">
-                  Analytics dashboard<small>Drop <code>analytics.png</code> in assets/images · 1600 ×
-                    1000</small>
-                </div>
-                <img src="<?php echo za_asset('images/analytics.png'); ?>" alt="11za Analytics dashboard" loading="lazy" decoding="async" />
+                <img src="<?php echo za_asset('images/analytics.png'); ?>" alt="11za analytics dashboard filtered by team member and date range" loading="lazy" decoding="async" />
               </div>
             </div>
           </div>
@@ -680,6 +648,31 @@ get_header();
             qualifying questions, books the visit or demo, and drops a summary
             into your shared inbox.
           </p>
+          <div style="margin-top: 28px">
+            <a class="btn btn-green" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Get early access →</a>
+          </div>
+        </div>
+        <div class="voice-card" id="voiceCard">
+          <div class="vc-top">
+            <span class="vc-live"><i></i>Live sample</span>
+            <span class="vc-time"><span id="vcCur">0:00</span> / <span id="vcDur">--:--</span></span>
+          </div>
+          <div class="vc-main">
+            <button class="vc-play" id="vcPlay" type="button" aria-label="Play voice sample">
+              <svg class="i-play" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+              <svg class="i-pause" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>
+            </button>
+            <div class="vc-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="vc-bar" id="vcBar" role="slider" aria-label="Seek" tabindex="0"><div id="vcFill"></div></div>
+          <div class="vc-copy">
+            <b>Hear the 11za AI voice agent</b>
+            <span>A real sample of how it talks to a new lead.</span>
+          </div>
+          <audio id="vcAudio" preload="none">
+            <source src="<?php echo za_asset( 'audio/ai-voice-demo.wav' ); ?>" type="audio/wav">
+          </audio>
+        </div>
           <div class="flow" id="flow">
             <div class="fl">
               <i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#09AF72" stroke-width="2"
@@ -731,55 +724,6 @@ get_header();
               </div>
             </div>
           </div>
-          <div style="margin-top: 28px">
-            <a class="btn btn-green" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Get early access →</a>
-          </div>
-        </div>
-        <div class="call ai-demo-card" aria-label="11za AI voice demo">
-          <div class="ai-demo-header">
-            <span class="live"><i></i> AI VOICE AGENT</span>
-            <span class="demo-tag">LIVE DEMO</span>
-          </div>
-
-          <div class="agent-visual">
-            <div class="agent-glow"></div>
-
-            <img src="<?php echo za_asset('images/ai-voice-agent.png'); ?>" alt="11za AI Voice Agent" class="agent-image" />
-
-            <span class="agent-status"> <i></i> Ready to talk </span>
-          </div>
-
-          <div class="agent-info">
-            <h3>Meet your AI Voice Agent</h3>
-            <p>Natural conversations. Instant lead qualification. 24/7.</p>
-          </div>
-
-          <div class="voice-player">
-            <div class="voice-player-top">
-              <span id="voiceStatus">Listen to AI demo</span>
-              <span id="voiceTime">00:00</span>
-            </div>
-
-            <div class="wave" id="wave">
-              <i></i><i></i><i></i><i></i><i></i> <i></i><i></i><i></i><i></i><i></i>
-              <i></i><i></i><i></i><i></i><i></i> <i></i><i></i><i></i><i></i><i></i>
-              <i></i><i></i><i></i><i></i><i></i>
-            </div>
-
-            <div class="voice-controls">
-              <button class="btn btn-green" id="toggleCall">
-                ▶ Play AI Voice
-              </button>
-            </div>
-          </div>
-
-          <div class="agent-features">
-            <span>✓ Natural AI conversation</span>
-            <span>✓ Lead qualification</span>
-            <span>✓ Appointment booking</span>
-            <span>✓ Call summary</span>
-          </div>
-        </div>
       </div>
     </section>
     <section id="industries">
@@ -1204,7 +1148,8 @@ get_header();
               <div class="dur">6 months</div>
             </div>
             <div class="price"><b>₹10,000</b><span>+ GST</span></div>
-            <a class="btn btn-navy" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Get started</a>
+            <a class="btn btn-navy" href="<?php echo esc_url( add_query_arg( 'plan', 'halfyearly', home_url( '/signup-form/' ) ) ); ?>">Get started</a>
+            <a class="plan-alt" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">or book a demo</a>
           </div>
           <div class="plan best">
             <span class="tagp">MOST POPULAR</span>
@@ -1213,7 +1158,8 @@ get_header();
               <div class="dur">12 months</div>
             </div>
             <div class="price"><b>₹15,000</b><span>+ GST</span></div>
-            <a class="btn btn-green" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Get started</a>
+            <a class="btn btn-green" href="<?php echo esc_url( add_query_arg( 'plan', 'yearly', home_url( '/signup-form/' ) ) ); ?>">Get started</a>
+            <a class="plan-alt" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">or book a demo</a>
           </div>
           <div class="plan">
             <div>
@@ -1466,8 +1412,8 @@ get_header();
           <details>
             <summary>How long does setup take?</summary>
             <p>
-              Usually about 3 days: Meta approval, team setup and a 4-hour
-              training session.
+              Usually about 3 days*: Meta approval, team setup and a 4-hour
+              training session.<br><small>*Depends on Meta's review and document verification. <a href="<?php echo esc_url( home_url( '/terms-conditions/' ) ); ?>">Terms &amp; conditions</a> apply.</small>
             </p>
           </details>
           <details>

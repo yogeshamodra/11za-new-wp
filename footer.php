@@ -97,7 +97,7 @@
   </footer>
 
   <script src="<?php echo za_asset('js/wa-popup.js'); ?>?v=<?php echo filemtime(get_template_directory() . '/assets/js/wa-popup.js'); ?>"></script>
-  <a class="wa-float" href="https://wa.me/919726654060" aria-label="Chat with 11za on WhatsApp"><img src="<?php echo za_asset('images/whatsapp.png'); ?>" alt="" width="40" height="40" style="width:100%;height:100%;border-radius:50%;display:block"></a>
+  <a class="wa-float" href="https://wa.me/919726654060" aria-label="Chat with 11za on WhatsApp"><img src="<?php echo za_asset('images/whatsapp.png'); ?>" alt="WhatsApp" width="40" height="40" style="width:100%;height:100%;border-radius:50%;display:block"></a>
 <?php endif; ?>
 
 <script>

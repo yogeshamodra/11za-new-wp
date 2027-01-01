@@ -45,10 +45,11 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
             <input type="text" name="url" id="url" autocomplete="url" placeholder="Website Url" value="">
             <span class="text-danger d-none" id="wuerror"></span>
           </label>
+          <?php $za_plan = ( isset( $_GET['plan'] ) && 'halfyearly' === $_GET['plan'] ) ? 'halfyearly' : 'yearly'; // chosen on the pricing cards ?>
           <label>Select plan type
             <select name="plan_type" id="plan_type" class="wpcf7-form-control wpcf7-select wpcf7-validates-as-required">
-                                    <option value="halfyearly">Half Yearly (10,000 + GST)</option>
-                                    <option value="yearly" selected>Yearly (15,000 + GST)</option>
+                                    <option value="halfyearly" <?php selected( $za_plan, 'halfyearly' ); ?>>Half Yearly (10,000 + GST)</option>
+                                    <option value="yearly" <?php selected( $za_plan, 'yearly' ); ?>>Yearly (15,000 + GST)</option>
                                 </select>
             <span class="text-danger d-none" id="perror"></span>
           </label>

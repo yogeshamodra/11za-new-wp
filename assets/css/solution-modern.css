@@ -288,3 +288,8 @@ main>section.re-day:not(.hero) { background-color: #F4FBF7; }
 .re-price-plans li b small { font-size: .9rem; font-weight: 600; color: #B9DACE; }
 @media (max-width: 980px) { .re-price { grid-template-columns: 1fr; } }
 @media (max-width: 520px) { .re-price-plans { grid-template-columns: 1fr; } .re-price-copy .re-price-acts > * { flex: 1 1 100%; justify-content: center; text-align: center; } }
+
+/* phones: headline and buttons first, chat mockup below */
+@media (max-width: 767px) {
+  .re-stage { order: 0; margin-top: 12px; }
+}

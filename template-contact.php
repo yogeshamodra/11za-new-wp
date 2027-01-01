@@ -78,7 +78,7 @@ get_header();
       <details><summary>What is the fastest way to reach you?</summary><p>WhatsApp. Message us at +91 97266 54060 and we will pick it up there. You can also email hello@11za.com or call the same number.</p></details>
       <details><summary>How soon will I hear back?</summary><p>We reply within one working day. Messages sent on WhatsApp during office hours are usually answered sooner.</p></details>
       <details><summary>Can I see 11za with my own business before I decide?</summary><p>Yes. Book a 1-on-1 demo and we will walk through it using your business as the example. Pricing is also listed on our pricing page.</p></details>
-      <details><summary>How long does it take to get started?</summary><p>Usually about 3 days: Meta approval, team setup and a 4-hour training session for your team.</p></details>
+      <details><summary>How long does it take to get started?</summary><p>Usually about 3 days*: Meta approval, team setup and a 4-hour training session for your team.<br><small>*Depends on Meta's review and document verification. <a href="<?php echo esc_url( home_url( '/terms-conditions/' ) ); ?>">Terms &amp; conditions</a> apply.</small></p></details>
       <details><summary>Where is your office, and when is it open?</summary><p>Engees Communications Private Limited, 509 - Nemi Eminent, New City Light Rd, Surat, Gujarat - 395007. We are open Monday to Saturday, 10am to 7pm.</p></details>
       <details><summary>Where can my developers find the API documentation?</summary><p>The 11za API documentation is public and needs no sign-up. The link is in the website footer.</p></details>
     </div>

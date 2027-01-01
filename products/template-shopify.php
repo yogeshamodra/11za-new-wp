@@ -20,7 +20,7 @@ get_header();
           <a class="btn btn-line" href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>">See pricing</a>
         </div>
       </div>
-      <div class="pshot campaign-img"><img src="<?php echo za_asset( 'images/products/11za-shopify-woocommerce-hero.png' ); ?>" alt="Shopify and WooCommerce stores connected through 11za to WhatsApp order messages" width="2200" height="1600" fetchpriority="high" onerror="this.parentNode.classList.add('missing')"><span class="pshot-ph">Screenshot needed: Shopify &amp; WooCommerce hero</span></div>
+      <div class="pshot campaign-img has-mobile"><picture><source media="(max-width: 767px)" srcset="<?php echo za_asset( 'images/products/11za-shopify-woocommerce-hero-mobile.png' ); ?>" width="1000" height="1600"><img src="<?php echo za_asset( 'images/products/11za-shopify-woocommerce-hero.png' ); ?>" alt="Shopify and WooCommerce stores connected through 11za to WhatsApp order messages" width="2200" height="1600" fetchpriority="high" onerror="this.closest('.pshot').classList.add('missing')"></picture><span class="pshot-ph">Screenshot needed: Shopify &amp; WooCommerce hero</span></div>
     </div>
   </div>
 </section>

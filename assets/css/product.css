@@ -986,3 +986,6 @@
 .app-badges a svg { flex: 0 0 22px; }
 .app-badges a span { display: flex; flex-direction: column; font-weight: 700; font-size: .95rem; white-space: nowrap; }
 .app-badges a small { font-size: .62rem; font-weight: 600; opacity: .8; text-transform: uppercase; letter-spacing: .05em; }
+
+/* portrait hero image on phones */
+@media (max-width: 767px) { .pshot.has-mobile { aspect-ratio: 5 / 8; min-height: 0; } }

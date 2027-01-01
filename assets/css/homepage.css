@@ -3423,7 +3423,7 @@ footer .fbadges img { width: auto; }
 
 /* footer: balanced column widths and spacing */
 footer { padding-block: 64px 32px; }
-footer .fcols { grid-template-columns: minmax(0, 1.6fr) minmax(0, .9fr) minmax(0, 1.1fr) minmax(0, 1.2fr) minmax(0, .9fr); column-gap: clamp(24px, 3.5vw, 56px); row-gap: 36px; align-items: start; }
+footer .fcols { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1.1fr) minmax(0, .85fr) max-content; column-gap: clamp(20px, 2.6vw, 44px); row-gap: 36px; align-items: start; }
 footer .fcols h4 { margin-bottom: 14px; }
 footer .fcols a { padding: 5px 0; line-height: 1.35; }
 footer .fcols p { max-width: 32ch; margin-top: 16px; line-height: 1.6; }
@@ -3440,9 +3440,9 @@ footer .legal { margin-top: 22px; padding-top: 18px; border-top: 1px solid #D5EA
 }
 @media (max-width: 380px) { footer .fcols { grid-template-columns: 1fr; } }
 
-/* footer tablet: brand on top, the four link columns evenly across (no orphan Company column) */
+/* footer tablet: brand on top, the five link columns in two rows of three */
 @media (min-width: 681px) and (max-width: 980px) {
-  footer .fcols { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 20px; }
+  footer .fcols { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 20px; }
 }
 @media (max-width: 680px) {
   footer .fcols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -3455,3 +3455,95 @@ footer .fcols p { font-size: 1rem; }
 footer .legal { font-size: 16px; }
 footer .legal a { font-size: inherit; }
 footer .fbar .fapps .fplay span { font-size: .92rem; }
+
+/* AI Calls section: same voice sample card as the AI Calls page hero (styles copied from product.css). */
+/* Hero voice sample card */
+.voice-card {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  border-radius: 24px;
+  padding: 24px 26px 26px;
+  background: linear-gradient(145deg, #0D163F 0%, #14224f 55%, #0b4d44 130%);
+  box-shadow: 0 24px 60px -20px rgba(13, 22, 63, .55);
+}
+.voice-card::before {
+  content: "";
+  position: absolute;
+  width: 280px; height: 280px;
+  right: -90px; top: -110px;
+  background: radial-gradient(circle, rgba(9, 175, 114, .45), transparent 65%);
+  pointer-events: none;
+}
+.voice-card > * { position: relative; }
+.vc-top { display: flex; justify-content: space-between; align-items: center; font-size: .8rem; }
+.vc-live {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 5px 12px; border-radius: 999px;
+  background: rgba(255, 255, 255, .1);
+  font-weight: 700; letter-spacing: .04em;
+}
+.vc-live i { width: 8px; height: 8px; border-radius: 50%; background: #09AF72; box-shadow: 0 0 0 0 rgba(9, 175, 114, .7); }
+.voice-card.playing .vc-live i { animation: vcPulse 1.4s infinite; }
+.vc-time { color: rgba(255, 255, 255, .7); font-variant-numeric: tabular-nums; }
+.vc-main { display: flex; align-items: center; gap: 20px; margin: 26px 0 18px; }
+.vc-play {
+  flex: none;
+  width: 68px; height: 68px;
+  border: 0; border-radius: 50%;
+  display: grid; place-items: center;
+  background: #09AF72; color: #fff;
+  cursor: pointer;
+  box-shadow: 0 10px 26px -6px rgba(9, 175, 114, .8);
+  transition: transform .2s, background .2s;
+}
+.vc-play:hover { transform: scale(1.07); background: #0bc582; }
+.vc-play:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.vc-play .i-play { margin-left: 3px; }
+.vc-play .i-pause { display: none; }
+.voice-card.playing .i-play { display: none; }
+.voice-card.playing .i-pause { display: block; }
+.vc-wave { flex: 1; height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 3px; }
+.vc-wave i {
+  flex: 1; max-width: 6px; min-width: 3px;
+  height: 22%; border-radius: 4px;
+  background: rgba(255, 255, 255, .35);
+  transition: background .3s;
+}
+.vc-wave i:nth-child(3n) { height: 55%; }
+.vc-wave i:nth-child(4n+1) { height: 85%; }
+.vc-wave i:nth-child(5n+2) { height: 38%; }
+.voice-card.playing .vc-wave i { background: #09AF72; animation: vcBeat 1s ease-in-out infinite; }
+.vc-wave i:nth-child(odd) { animation-delay: -.4s !important; }
+.vc-wave i:nth-child(3n) { animation-delay: -.7s !important; }
+.vc-bar { height: 6px; border-radius: 6px; background: rgba(255, 255, 255, .16); cursor: pointer; overflow: hidden; }
+.vc-bar:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.vc-bar div { height: 100%; width: 0; border-radius: 6px; background: linear-gradient(90deg, #09AF72, #5eead0); }
+.vc-copy { margin-top: 18px; }
+.vc-copy b { display: block; font-size: 1.05rem; }
+.vc-copy span { color: rgba(255, 255, 255, .7); font-size: .9rem; }
+@keyframes vcBeat { 0%, 100% { transform: scaleY(.45); } 50% { transform: scaleY(1.15); } }
+@keyframes vcPulse { 70% { box-shadow: 0 0 0 9px rgba(9, 175, 114, 0); } 100% { box-shadow: 0 0 0 0 rgba(9, 175, 114, 0); } }
+@media (prefers-reduced-motion: reduce) {
+  .voice-card.playing .vc-wave i, .voice-card.playing .vc-live i { animation: none; }
+}
+/* the home section is dark, so outline the card */
+.ai-band .voice-card { border: 1px solid rgba(255, 255, 255, .16); }
+.ai-band .voice-card .vc-copy b { color: #fff; }
+/* heading and player side by side, the five steps in one row below */
+.ai-grid .flow { grid-column: 1 / -1; margin-top: 0; }
+@media (min-width: 981px) {
+  .ai-grid { row-gap: 40px; }
+  .ai-grid .flow { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+  .ai-grid .fl { grid-template-columns: 1fr; align-content: start; padding: 18px 16px; }
+}
+/* pricing cards: quiet second option under "Get started" */
+.plan .plan-alt { align-self: center; font-size: .9rem; font-weight: 600; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.plan .plan-alt:hover { color: var(--green); }
+@media (min-width: 921px) { .plan > .btn:last-child { margin-bottom: 41px; } }
+
+/* Tutorial list pages use an H1 that looks like the other section headings */
+.head h1 {
+  font-size: clamp(2rem, 4.4vw, 3.1rem);
+  font-weight: 800
+}

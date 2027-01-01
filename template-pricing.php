@@ -27,7 +27,8 @@ get_header();
         </div>
         <div class="price"><b>₹10,000</b><span>+ GST</span></div>
         <p class="eq">About ₹1,667 per month</p>
-        <a class="btn btn-navy" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Get started</a>
+        <a class="btn btn-navy" href="<?php echo esc_url( add_query_arg( 'plan', 'halfyearly', home_url( '/signup-form/' ) ) ); ?>">Get started</a>
+        <a class="plan-alt" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">or book a demo</a>
       </div>
 
       <div class="plan best">
@@ -38,7 +39,8 @@ get_header();
         </div>
         <div class="price"><b>₹15,000</b><span>+ GST</span></div>
         <p class="eq">About ₹1,250 per month <span class="save">Save ₹5,000 vs two half-yearly plans</span></p>
-        <a class="btn btn-green" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">Get started</a>
+        <a class="btn btn-green" href="<?php echo esc_url( add_query_arg( 'plan', 'yearly', home_url( '/signup-form/' ) ) ); ?>">Get started</a>
+        <a class="plan-alt" href="https://cal.com/11za-demo/30min" target="_blank" rel="noopener">or book a demo</a>
       </div>
 
       <div class="plan">
@@ -297,7 +299,7 @@ get_header();
       </details>
       <details>
         <summary>How long does setup take?</summary>
-        <p>Usually about 3 days: Meta approval, team setup and a 4-hour training session.</p>
+        <p>Usually about 3 days*: Meta approval, team setup and a 4-hour training session.<br><small>*Depends on Meta's review and document verification. <a href="<?php echo esc_url( home_url( '/terms-conditions/' ) ); ?>">Terms &amp; conditions</a> apply.</small></p>
       </details>
       <details>
         <summary>Can I keep my current business number?</summary>

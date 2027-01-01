@@ -10,13 +10,18 @@ if ( ! defined( 'ABSPATH' ) ) {
 $term    = is_tax( 'tutorial_category' ) ? get_queried_object() : null;
 $title   = $term ? $term->name : 'Tutorials';
 $eyebrow = $term ? 'Tutorials' : 'Learn with 11za';
+// Page heading (H1) for the two category lists; other lists keep the name above.
+$headings = array( 'knowledge-center' => '11ZA Knowledge Center: how-to guides', 'case-study' => '11ZA case studies' );
+if ( $term && isset( $headings[ $term->slug ] ) ) {
+	$title = $headings[ $term->slug ];
+}
 ?>
 <main>
   <section class="soft">
     <div class="container wrap">
       <div class="head center">
         <span class="eyebrow"><?php echo esc_html( $eyebrow ); ?></span>
-        <h2><?php echo esc_html( $title ); ?></h2>
+        <h1><?php echo esc_html( $title ); ?></h1>
         <?php if ( $term && $term->description ) : ?><p class="lede"><?php echo esc_html( $term->description ); ?></p><?php endif; ?>
       </div>
 
@@ -35,9 +40,9 @@ $eyebrow = $term ? 'Tutorials' : 'Learn with 11za';
             <?php /* Thumbnail + play button; the real YouTube player is only loaded when it is clicked (script at the bottom). */ ?>
             <button type="button" class="vplay" data-vid="<?php echo esc_attr( $vid ); ?>" data-title="<?php echo esc_attr( get_the_title() ); ?>" aria-label="<?php echo esc_attr( 'Play video: ' . get_the_title() ); ?>">
               <?php if ( has_post_thumbnail() ) : ?>
-                <?php the_post_thumbnail( 'large', array( 'alt' => '', 'loading' => 'lazy', 'decoding' => 'async' ) ); ?>
+                <?php the_post_thumbnail( 'large', array( 'alt' => get_the_title(), 'loading' => 'lazy', 'decoding' => 'async' ) ); ?>
               <?php else : ?>
-                <img src="<?php echo esc_url( 'https://img.youtube.com/vi/' . rawurlencode( $vid ) . '/hqdefault.jpg' ); ?>" alt="" loading="lazy" decoding="async" />
+                <img src="<?php echo esc_url( 'https://img.youtube.com/vi/' . rawurlencode( $vid ) . '/hqdefault.jpg' ); ?>" alt="<?php echo esc_attr( get_the_title() ); ?>" loading="lazy" decoding="async" />
               <?php endif; ?>
               <span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="#0D163F" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg></span>
             </button>
